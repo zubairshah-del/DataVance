@@ -1,0 +1,26 @@
+[
+  {
+    "id": "usr_admin",
+    "name": "Workspace Administrator",
+    "email": "admin@datavance.local",
+    "role": "Admin",
+    "passwordHash": "$2b$10$UvdVizbDEmFU8pV1Ow4XFusNp1zxFHvezhfP5b4ncCVVQQzSHKu06",
+    "createdAt": "2026-12-17T09:46:47.656Z"
+  },
+  {
+    "id": "usr_analyst",
+    "name": "Lead Data Analyst",
+    "email": "analyst@datavance.local",
+    "role": "Analyst",
+    "passwordHash": "$2b$10$9iSPXzASNjhIzAWRy.rhveuXgnFRZa2DyEo7H9tpBNh4SuWZwmzyS",
+    "createdAt": "2026-12-17T09:46:47.753Z"
+  },
+  {
+    "id": "usr_viewer",
+    "name": "Executive Viewer",
+    "email": "viewer@datavance.local",
+    "role": "Viewer",
+    "passwordHash": "$2b$10$r/RaMlgvNY3PihSWkSLdY.m3f4Cb.DkpuDmc9/peQIIRuIpVBuQty",
+    "createdAt": "2026-12-17T09:46:47.847Z"
+  }
+]

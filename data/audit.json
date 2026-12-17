@@ -1,0 +1,101 @@
+[
+  {
+    "id": "aud_41c3058e25",
+    "timestamp": "2026-12-17T10:44:59.297Z",
+    "userId": "usr_admin",
+    "userName": "Workspace Administrator",
+    "userRole": "Admin",
+    "action": "SETTINGS_UPDATED",
+    "resource": "Workspace Settings",
+    "details": "Updated workspace display currency to USD (en-US)",
+    "status": "success"
+  },
+  {
+    "id": "aud_5559938ce9",
+    "timestamp": "2026-12-17T10:44:59.269Z",
+    "userId": "usr_admin",
+    "userName": "Workspace Administrator",
+    "userRole": "Admin",
+    "action": "SETTINGS_UPDATED",
+    "resource": "Workspace Settings",
+    "details": "Updated workspace display currency to PKR (en-PK)",
+    "status": "success"
+  },
+  {
+    "id": "aud_ecc4dae4df",
+    "timestamp": "2026-12-17T10:33:28.690Z",
+    "userId": "usr_admin",
+    "userName": "Workspace Administrator",
+    "userRole": "Admin",
+    "action": "BIG_DATA_STREAM_INDEXED",
+    "resource": "discard_test.csv",
+    "details": "Streamed 0.0 MB (2 rows)",
+    "status": "success"
+  },
+  {
+    "id": "aud_4af0383eb0",
+    "timestamp": "2026-12-17T10:33:28.666Z",
+    "userId": "usr_admin",
+    "userName": "Workspace Administrator",
+    "userRole": "Admin",
+    "action": "DATASET_DELETED",
+    "resource": "delete_test.csv",
+    "details": "Deleted uploaded dataset \"delete_test\" (delete_test) and disk stream file",
+    "status": "success"
+  },
+  {
+    "id": "aud_c70b33e31a",
+    "timestamp": "2026-12-17T10:33:28.577Z",
+    "userId": "usr_admin",
+    "userName": "Workspace Administrator",
+    "userRole": "Admin",
+    "action": "DATASETS_IMPORTED",
+    "resource": "Global Retail & Distribution Demo",
+    "details": "Imported 1 dataset(s): delete_test",
+    "status": "success"
+  },
+  {
+    "id": "aud_9c92a41885",
+    "timestamp": "2026-12-17T10:33:28.503Z",
+    "userId": "usr_admin",
+    "userName": "Workspace Administrator",
+    "userRole": "Admin",
+    "action": "BIG_DATA_STREAM_INDEXED",
+    "resource": "delete_test.csv",
+    "details": "Streamed 0.0 MB (2 rows)",
+    "status": "success"
+  },
+  {
+    "id": "aud_76d6f5287d",
+    "timestamp": "2026-12-17T10:14:17.610Z",
+    "userId": "usr_admin",
+    "userName": "Workspace Administrator",
+    "userRole": "Admin",
+    "action": "BIG_DATA_STREAM_INDEXED",
+    "resource": "smoke_stream_test.csv",
+    "details": "Streamed 0.0 MB (3 rows)",
+    "status": "success"
+  },
+  {
+    "id": "aud_8558fb9ca6",
+    "timestamp": "2026-12-17T09:46:52.855Z",
+    "userId": "usr_admin",
+    "userName": "Workspace Administrator",
+    "userRole": "Admin",
+    "action": "SQL_EXECUTED",
+    "resource": "enterprise_retail",
+    "details": "SELECT region, ROUND(SUM(revenue),2) AS total_rev FROM sales_transactions GROUP BY region  (5 rows)",
+    "status": "success"
+  },
+  {
+    "id": "aud_init",
+    "timestamp": "2026-12-17T09:46:47.848Z",
+    "userId": "usr_admin",
+    "userName": "Workspace Administrator",
+    "userRole": "Admin",
+    "action": "WORKSPACE_INITIALIZED",
+    "resource": "System",
+    "details": "Initialized workspace and provisioned demonstration project.",
+    "status": "success"
+  }
+]

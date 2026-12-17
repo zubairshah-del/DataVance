@@ -1,0 +1,6 @@
+{
+  "name": "Business Intelli",
+  "description": "Enterprise AI-powered Business Intelligence, Data Analytics, Data Modelling, DAX Studio, and Relational Database Management platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

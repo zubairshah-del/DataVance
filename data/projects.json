@@ -1,0 +1,5074 @@
+{
+  "projects": [
+    {
+      "id": "proj_demo_retail",
+      "name": "Global Retail & Distribution Demo",
+      "description": "Demonstration multi-table star schema with 24 months of sales transactions, customers, products, and channel distributors.",
+      "ownerId": "usr_admin",
+      "datasets": [
+        {
+          "id": "ds_sales",
+          "name": "Sales Transactions",
+          "tableName": "sales_transactions",
+          "sourceType": "sample",
+          "fileName": "sales_transactions_sample.csv",
+          "role": "fact",
+          "primaryKey": [
+            "order_id"
+          ],
+          "columns": [
+            {
+              "name": "order_id",
+              "type": "string"
+            },
+            {
+              "name": "order_date",
+              "type": "date"
+            },
+            {
+              "name": "customer_id",
+              "type": "string"
+            },
+            {
+              "name": "product_id",
+              "type": "string"
+            },
+            {
+              "name": "distributor_id",
+              "type": "string"
+            },
+            {
+              "name": "region",
+              "type": "string"
+            },
+            {
+              "name": "quantity",
+              "type": "integer"
+            },
+            {
+              "name": "discount_pct",
+              "type": "number"
+            },
+            {
+              "name": "revenue",
+              "type": "number"
+            },
+            {
+              "name": "cogs",
+              "type": "integer"
+            },
+            {
+              "name": "profit",
+              "type": "number"
+            },
+            {
+              "name": "budget_revenue",
+              "type": "number"
+            },
+            {
+              "name": "order_status",
+              "type": "string"
+            }
+          ],
+          "rows": [
+            {
+              "order_id": "ORD-10001",
+              "order_date": "2025-01-02",
+              "customer_id": "CUS-01",
+              "product_id": "PRD-101",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 4,
+              "discount_pct": 0.08,
+              "revenue": 2907.2,
+              "cogs": 1680,
+              "profit": 1227.2,
+              "budget_revenue": 2790.91,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10002",
+              "order_date": "2025-01-05",
+              "customer_id": "CUS-08",
+              "product_id": "PRD-104",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 6,
+              "discount_pct": 0,
+              "revenue": 3240,
+              "cogs": 660,
+              "profit": 2580,
+              "budget_revenue": 3110.4,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10003",
+              "order_date": "2025-01-08",
+              "customer_id": "CUS-15",
+              "product_id": "PRD-107",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 8,
+              "discount_pct": 0,
+              "revenue": 3680,
+              "cogs": 680,
+              "profit": 3000,
+              "budget_revenue": 3532.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10004",
+              "order_date": "2025-01-11",
+              "customer_id": "CUS-07",
+              "product_id": "PRD-110",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 10,
+              "discount_pct": 0,
+              "revenue": 3900,
+              "cogs": 1900,
+              "profit": 2000,
+              "budget_revenue": 3744,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10005",
+              "order_date": "2025-01-14",
+              "customer_id": "CUS-14",
+              "product_id": "PRD-101",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 12,
+              "discount_pct": 0.08,
+              "revenue": 8721.6,
+              "cogs": 5040,
+              "profit": 3681.6,
+              "budget_revenue": 8372.74,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10006",
+              "order_date": "2025-01-17",
+              "customer_id": "CUS-06",
+              "product_id": "PRD-104",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 14,
+              "discount_pct": 0.05,
+              "revenue": 7182,
+              "cogs": 1540,
+              "profit": 5642,
+              "budget_revenue": 6894.72,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10007",
+              "order_date": "2025-01-20",
+              "customer_id": "CUS-13",
+              "product_id": "PRD-107",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 16,
+              "discount_pct": 0,
+              "revenue": 7360,
+              "cogs": 1360,
+              "profit": 6000,
+              "budget_revenue": 7065.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10008",
+              "order_date": "2025-01-23",
+              "customer_id": "CUS-05",
+              "product_id": "PRD-110",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 4,
+              "discount_pct": 0,
+              "revenue": 1560,
+              "cogs": 760,
+              "profit": 800,
+              "budget_revenue": 1497.6,
+              "order_status": "Delayed"
+            },
+            {
+              "order_id": "ORD-10009",
+              "order_date": "2025-02-02",
+              "customer_id": "CUS-04",
+              "product_id": "PRD-106",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 5,
+              "discount_pct": 0.08,
+              "revenue": 2392,
+              "cogs": 1400,
+              "profit": 992,
+              "budget_revenue": 2296.32,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10010",
+              "order_date": "2025-02-05",
+              "customer_id": "CUS-11",
+              "product_id": "PRD-109",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 8,
+              "discount_pct": 0,
+              "revenue": 3040,
+              "cogs": 560,
+              "profit": 2480,
+              "budget_revenue": 2918.4,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10011",
+              "order_date": "2025-02-08",
+              "customer_id": "CUS-03",
+              "product_id": "PRD-112",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 10,
+              "discount_pct": 0,
+              "revenue": 3500,
+              "cogs": 600,
+              "profit": 2900,
+              "budget_revenue": 3360,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10012",
+              "order_date": "2025-02-11",
+              "customer_id": "CUS-10",
+              "product_id": "PRD-103",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 12,
+              "discount_pct": 0,
+              "revenue": 15480,
+              "cogs": 8160,
+              "profit": 7320,
+              "budget_revenue": 14860.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10013",
+              "order_date": "2025-02-14",
+              "customer_id": "CUS-02",
+              "product_id": "PRD-106",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 14,
+              "discount_pct": 0.08,
+              "revenue": 6697.6,
+              "cogs": 3920,
+              "profit": 2777.6,
+              "budget_revenue": 6429.7,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10014",
+              "order_date": "2025-02-17",
+              "customer_id": "CUS-09",
+              "product_id": "PRD-109",
+              "distributor_id": "DST-05",
+              "region": "Middle East",
+              "quantity": 16,
+              "discount_pct": 0.05,
+              "revenue": 5776,
+              "cogs": 1120,
+              "profit": 4656,
+              "budget_revenue": 5544.96,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10015",
+              "order_date": "2025-02-20",
+              "customer_id": "CUS-01",
+              "product_id": "PRD-112",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 19,
+              "discount_pct": 0,
+              "revenue": 6650,
+              "cogs": 1140,
+              "profit": 5510,
+              "budget_revenue": 6384,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10016",
+              "order_date": "2025-02-23",
+              "customer_id": "CUS-08",
+              "product_id": "PRD-103",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 5,
+              "discount_pct": 0,
+              "revenue": 6450,
+              "cogs": 3400,
+              "profit": 3050,
+              "budget_revenue": 6192,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10017",
+              "order_date": "2025-03-02",
+              "customer_id": "CUS-07",
+              "product_id": "PRD-111",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 7,
+              "discount_pct": 0.08,
+              "revenue": 1861.16,
+              "cogs": 945,
+              "profit": 916.16,
+              "budget_revenue": 1786.71,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10018",
+              "order_date": "2025-03-05",
+              "customer_id": "CUS-14",
+              "product_id": "PRD-102",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 9,
+              "discount_pct": 0,
+              "revenue": 1791,
+              "cogs": 855,
+              "profit": 936,
+              "budget_revenue": 1719.36,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10019",
+              "order_date": "2025-03-08",
+              "customer_id": "CUS-06",
+              "product_id": "PRD-105",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 12,
+              "discount_pct": 0,
+              "revenue": 7440,
+              "cogs": 3720,
+              "profit": 3720,
+              "budget_revenue": 7142.4,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10020",
+              "order_date": "2025-03-11",
+              "customer_id": "CUS-13",
+              "product_id": "PRD-108",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 14,
+              "discount_pct": 0,
+              "revenue": 1610,
+              "cogs": 630,
+              "profit": 980,
+              "budget_revenue": 1545.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10021",
+              "order_date": "2025-03-14",
+              "customer_id": "CUS-05",
+              "product_id": "PRD-111",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 16,
+              "discount_pct": 0.08,
+              "revenue": 4254.08,
+              "cogs": 2160,
+              "profit": 2094.08,
+              "budget_revenue": 4083.92,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10022",
+              "order_date": "2025-03-17",
+              "customer_id": "CUS-12",
+              "product_id": "PRD-102",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 18,
+              "discount_pct": 0.05,
+              "revenue": 3402.9,
+              "cogs": 1710,
+              "profit": 1692.9,
+              "budget_revenue": 3266.78,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10023",
+              "order_date": "2025-03-20",
+              "customer_id": "CUS-04",
+              "product_id": "PRD-105",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 5,
+              "discount_pct": 0,
+              "revenue": 3100,
+              "cogs": 1550,
+              "profit": 1550,
+              "budget_revenue": 2976,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10024",
+              "order_date": "2025-03-23",
+              "customer_id": "CUS-11",
+              "product_id": "PRD-108",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 7,
+              "discount_pct": 0,
+              "revenue": 805,
+              "cogs": 315,
+              "profit": 490,
+              "budget_revenue": 772.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10025",
+              "order_date": "2025-04-02",
+              "customer_id": "CUS-10",
+              "product_id": "PRD-104",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 8,
+              "discount_pct": 0.08,
+              "revenue": 3974.4,
+              "cogs": 880,
+              "profit": 3094.4,
+              "budget_revenue": 3815.42,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10026",
+              "order_date": "2025-04-05",
+              "customer_id": "CUS-02",
+              "product_id": "PRD-107",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 11,
+              "discount_pct": 0,
+              "revenue": 5060,
+              "cogs": 935,
+              "profit": 4125,
+              "budget_revenue": 4857.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10027",
+              "order_date": "2025-04-08",
+              "customer_id": "CUS-09",
+              "product_id": "PRD-110",
+              "distributor_id": "DST-05",
+              "region": "Middle East",
+              "quantity": 13,
+              "discount_pct": 0,
+              "revenue": 5070,
+              "cogs": 2470,
+              "profit": 2600,
+              "budget_revenue": 4867.2,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10028",
+              "order_date": "2025-04-11",
+              "customer_id": "CUS-01",
+              "product_id": "PRD-101",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 15,
+              "discount_pct": 0,
+              "revenue": 11850,
+              "cogs": 6300,
+              "profit": 5550,
+              "budget_revenue": 11376,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10029",
+              "order_date": "2025-04-14",
+              "customer_id": "CUS-08",
+              "product_id": "PRD-104",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 18,
+              "discount_pct": 0.08,
+              "revenue": 8942.4,
+              "cogs": 1980,
+              "profit": 6962.4,
+              "budget_revenue": 8584.7,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10030",
+              "order_date": "2025-04-17",
+              "customer_id": "CUS-15",
+              "product_id": "PRD-107",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 20,
+              "discount_pct": 0.05,
+              "revenue": 8740,
+              "cogs": 1700,
+              "profit": 7040,
+              "budget_revenue": 8390.4,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10031",
+              "order_date": "2025-04-20",
+              "customer_id": "CUS-07",
+              "product_id": "PRD-110",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 6,
+              "discount_pct": 0,
+              "revenue": 2340,
+              "cogs": 1140,
+              "profit": 1200,
+              "budget_revenue": 2246.4,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10032",
+              "order_date": "2025-04-23",
+              "customer_id": "CUS-14",
+              "product_id": "PRD-101",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 8,
+              "discount_pct": 0,
+              "revenue": 6320,
+              "cogs": 3360,
+              "profit": 2960,
+              "budget_revenue": 6067.2,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10033",
+              "order_date": "2025-05-02",
+              "customer_id": "CUS-13",
+              "product_id": "PRD-109",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 9,
+              "discount_pct": 0.08,
+              "revenue": 3146.4,
+              "cogs": 630,
+              "profit": 2516.4,
+              "budget_revenue": 3020.54,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10034",
+              "order_date": "2025-05-05",
+              "customer_id": "CUS-05",
+              "product_id": "PRD-112",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 12,
+              "discount_pct": 0,
+              "revenue": 4200,
+              "cogs": 720,
+              "profit": 3480,
+              "budget_revenue": 4032,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10035",
+              "order_date": "2025-05-08",
+              "customer_id": "CUS-12",
+              "product_id": "PRD-103",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 14,
+              "discount_pct": 0,
+              "revenue": 18060,
+              "cogs": 9520,
+              "profit": 8540,
+              "budget_revenue": 17337.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10036",
+              "order_date": "2025-05-11",
+              "customer_id": "CUS-04",
+              "product_id": "PRD-106",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 16,
+              "discount_pct": 0,
+              "revenue": 8320,
+              "cogs": 4480,
+              "profit": 3840,
+              "budget_revenue": 7987.2,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10037",
+              "order_date": "2025-05-14",
+              "customer_id": "CUS-11",
+              "product_id": "PRD-109",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 19,
+              "discount_pct": 0.08,
+              "revenue": 6642.4,
+              "cogs": 1330,
+              "profit": 5312.4,
+              "budget_revenue": 6376.7,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10038",
+              "order_date": "2025-05-17",
+              "customer_id": "CUS-03",
+              "product_id": "PRD-112",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 5,
+              "discount_pct": 0.05,
+              "revenue": 1662.5,
+              "cogs": 300,
+              "profit": 1362.5,
+              "budget_revenue": 1596,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10039",
+              "order_date": "2025-05-20",
+              "customer_id": "CUS-10",
+              "product_id": "PRD-103",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 7,
+              "discount_pct": 0,
+              "revenue": 9030,
+              "cogs": 4760,
+              "profit": 4270,
+              "budget_revenue": 8668.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10040",
+              "order_date": "2025-05-23",
+              "customer_id": "CUS-02",
+              "product_id": "PRD-106",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 9,
+              "discount_pct": 0,
+              "revenue": 4680,
+              "cogs": 2520,
+              "profit": 2160,
+              "budget_revenue": 4492.8,
+              "order_status": "Delayed"
+            },
+            {
+              "order_id": "ORD-10041",
+              "order_date": "2025-06-02",
+              "customer_id": "CUS-01",
+              "product_id": "PRD-102",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 10,
+              "discount_pct": 0.08,
+              "revenue": 1830.8,
+              "cogs": 950,
+              "profit": 880.8,
+              "budget_revenue": 1757.57,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10042",
+              "order_date": "2025-06-05",
+              "customer_id": "CUS-08",
+              "product_id": "PRD-105",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 12,
+              "discount_pct": 0,
+              "revenue": 7440,
+              "cogs": 3720,
+              "profit": 3720,
+              "budget_revenue": 7142.4,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10043",
+              "order_date": "2025-06-08",
+              "customer_id": "CUS-15",
+              "product_id": "PRD-108",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 14,
+              "discount_pct": 0,
+              "revenue": 1610,
+              "cogs": 630,
+              "profit": 980,
+              "budget_revenue": 1545.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10044",
+              "order_date": "2025-06-11",
+              "customer_id": "CUS-07",
+              "product_id": "PRD-111",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 16,
+              "discount_pct": 0,
+              "revenue": 4624,
+              "cogs": 2160,
+              "profit": 2464,
+              "budget_revenue": 4439.04,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10045",
+              "order_date": "2025-06-14",
+              "customer_id": "CUS-14",
+              "product_id": "PRD-102",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 19,
+              "discount_pct": 0.08,
+              "revenue": 3478.52,
+              "cogs": 1805,
+              "profit": 1673.52,
+              "budget_revenue": 3339.38,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10046",
+              "order_date": "2025-06-17",
+              "customer_id": "CUS-06",
+              "product_id": "PRD-105",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 5,
+              "discount_pct": 0.05,
+              "revenue": 2945,
+              "cogs": 1550,
+              "profit": 1395,
+              "budget_revenue": 2827.2,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10047",
+              "order_date": "2025-06-20",
+              "customer_id": "CUS-13",
+              "product_id": "PRD-108",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 8,
+              "discount_pct": 0,
+              "revenue": 920,
+              "cogs": 360,
+              "profit": 560,
+              "budget_revenue": 883.2,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10048",
+              "order_date": "2025-06-23",
+              "customer_id": "CUS-05",
+              "product_id": "PRD-111",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 10,
+              "discount_pct": 0,
+              "revenue": 2890,
+              "cogs": 1350,
+              "profit": 1540,
+              "budget_revenue": 2774.4,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10049",
+              "order_date": "2025-07-02",
+              "customer_id": "CUS-04",
+              "product_id": "PRD-107",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 10,
+              "discount_pct": 0.08,
+              "revenue": 4232,
+              "cogs": 850,
+              "profit": 3382,
+              "budget_revenue": 4062.72,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10050",
+              "order_date": "2025-07-05",
+              "customer_id": "CUS-11",
+              "product_id": "PRD-110",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 12,
+              "discount_pct": 0,
+              "revenue": 4680,
+              "cogs": 2280,
+              "profit": 2400,
+              "budget_revenue": 4492.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10051",
+              "order_date": "2025-07-08",
+              "customer_id": "CUS-03",
+              "product_id": "PRD-101",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 14,
+              "discount_pct": 0,
+              "revenue": 11060,
+              "cogs": 5880,
+              "profit": 5180,
+              "budget_revenue": 10617.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10052",
+              "order_date": "2025-07-11",
+              "customer_id": "CUS-10",
+              "product_id": "PRD-104",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 16,
+              "discount_pct": 0,
+              "revenue": 8640,
+              "cogs": 1760,
+              "profit": 6880,
+              "budget_revenue": 8294.4,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10053",
+              "order_date": "2025-07-14",
+              "customer_id": "CUS-02",
+              "product_id": "PRD-107",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 4,
+              "discount_pct": 0.08,
+              "revenue": 1692.8,
+              "cogs": 340,
+              "profit": 1352.8,
+              "budget_revenue": 1625.09,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10054",
+              "order_date": "2025-07-17",
+              "customer_id": "CUS-09",
+              "product_id": "PRD-110",
+              "distributor_id": "DST-05",
+              "region": "Middle East",
+              "quantity": 6,
+              "discount_pct": 0.05,
+              "revenue": 2223,
+              "cogs": 1140,
+              "profit": 1083,
+              "budget_revenue": 2134.08,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10055",
+              "order_date": "2025-07-20",
+              "customer_id": "CUS-01",
+              "product_id": "PRD-101",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 8,
+              "discount_pct": 0,
+              "revenue": 6320,
+              "cogs": 3360,
+              "profit": 2960,
+              "budget_revenue": 6067.2,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10056",
+              "order_date": "2025-07-23",
+              "customer_id": "CUS-08",
+              "product_id": "PRD-104",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 10,
+              "discount_pct": 0,
+              "revenue": 5400,
+              "cogs": 1100,
+              "profit": 4300,
+              "budget_revenue": 5184,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10057",
+              "order_date": "2025-08-02",
+              "customer_id": "CUS-07",
+              "product_id": "PRD-112",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 10,
+              "discount_pct": 0.08,
+              "revenue": 3220,
+              "cogs": 600,
+              "profit": 2620,
+              "budget_revenue": 3091.2,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10058",
+              "order_date": "2025-08-05",
+              "customer_id": "CUS-14",
+              "product_id": "PRD-103",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 12,
+              "discount_pct": 0,
+              "revenue": 15480,
+              "cogs": 8160,
+              "profit": 7320,
+              "budget_revenue": 14860.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10059",
+              "order_date": "2025-08-08",
+              "customer_id": "CUS-06",
+              "product_id": "PRD-106",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 14,
+              "discount_pct": 0,
+              "revenue": 7280,
+              "cogs": 3920,
+              "profit": 3360,
+              "budget_revenue": 6988.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10060",
+              "order_date": "2025-08-11",
+              "customer_id": "CUS-13",
+              "product_id": "PRD-109",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 16,
+              "discount_pct": 0,
+              "revenue": 6080,
+              "cogs": 1120,
+              "profit": 4960,
+              "budget_revenue": 5836.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10061",
+              "order_date": "2025-08-14",
+              "customer_id": "CUS-05",
+              "product_id": "PRD-112",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 5,
+              "discount_pct": 0.08,
+              "revenue": 1610,
+              "cogs": 300,
+              "profit": 1310,
+              "budget_revenue": 1545.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10062",
+              "order_date": "2025-08-17",
+              "customer_id": "CUS-12",
+              "product_id": "PRD-103",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 6,
+              "discount_pct": 0.05,
+              "revenue": 7353,
+              "cogs": 4080,
+              "profit": 3273,
+              "budget_revenue": 7058.88,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10063",
+              "order_date": "2025-08-20",
+              "customer_id": "CUS-04",
+              "product_id": "PRD-106",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 8,
+              "discount_pct": 0,
+              "revenue": 4160,
+              "cogs": 2240,
+              "profit": 1920,
+              "budget_revenue": 3993.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10064",
+              "order_date": "2025-08-23",
+              "customer_id": "CUS-11",
+              "product_id": "PRD-109",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 10,
+              "discount_pct": 0,
+              "revenue": 3800,
+              "cogs": 700,
+              "profit": 3100,
+              "budget_revenue": 3648,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10065",
+              "order_date": "2025-09-02",
+              "customer_id": "CUS-10",
+              "product_id": "PRD-105",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 10,
+              "discount_pct": 0.08,
+              "revenue": 5704,
+              "cogs": 3100,
+              "profit": 2604,
+              "budget_revenue": 5475.84,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10066",
+              "order_date": "2025-09-05",
+              "customer_id": "CUS-02",
+              "product_id": "PRD-108",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 12,
+              "discount_pct": 0,
+              "revenue": 1380,
+              "cogs": 540,
+              "profit": 840,
+              "budget_revenue": 1324.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10067",
+              "order_date": "2025-09-08",
+              "customer_id": "CUS-09",
+              "product_id": "PRD-111",
+              "distributor_id": "DST-05",
+              "region": "Middle East",
+              "quantity": 14,
+              "discount_pct": 0,
+              "revenue": 4046,
+              "cogs": 1890,
+              "profit": 2156,
+              "budget_revenue": 3884.16,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10068",
+              "order_date": "2025-09-11",
+              "customer_id": "CUS-01",
+              "product_id": "PRD-102",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 3,
+              "discount_pct": 0,
+              "revenue": 597,
+              "cogs": 285,
+              "profit": 312,
+              "budget_revenue": 573.12,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10069",
+              "order_date": "2025-09-14",
+              "customer_id": "CUS-08",
+              "product_id": "PRD-105",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 5,
+              "discount_pct": 0.08,
+              "revenue": 2852,
+              "cogs": 1550,
+              "profit": 1302,
+              "budget_revenue": 2737.92,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10070",
+              "order_date": "2025-09-17",
+              "customer_id": "CUS-15",
+              "product_id": "PRD-108",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 7,
+              "discount_pct": 0.05,
+              "revenue": 764.75,
+              "cogs": 315,
+              "profit": 449.75,
+              "budget_revenue": 734.16,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10071",
+              "order_date": "2025-09-20",
+              "customer_id": "CUS-07",
+              "product_id": "PRD-111",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 8,
+              "discount_pct": 0,
+              "revenue": 2312,
+              "cogs": 1080,
+              "profit": 1232,
+              "budget_revenue": 2219.52,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10072",
+              "order_date": "2025-09-23",
+              "customer_id": "CUS-14",
+              "product_id": "PRD-102",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 10,
+              "discount_pct": 0,
+              "revenue": 1990,
+              "cogs": 950,
+              "profit": 1040,
+              "budget_revenue": 1910.4,
+              "order_status": "Delayed"
+            },
+            {
+              "order_id": "ORD-10073",
+              "order_date": "2025-10-02",
+              "customer_id": "CUS-13",
+              "product_id": "PRD-110",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 11,
+              "discount_pct": 0.08,
+              "revenue": 3946.8,
+              "cogs": 2090,
+              "profit": 1856.8,
+              "budget_revenue": 3788.93,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10074",
+              "order_date": "2025-10-05",
+              "customer_id": "CUS-05",
+              "product_id": "PRD-101",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 12,
+              "discount_pct": 0,
+              "revenue": 9480,
+              "cogs": 5040,
+              "profit": 4440,
+              "budget_revenue": 9100.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10075",
+              "order_date": "2025-10-08",
+              "customer_id": "CUS-12",
+              "product_id": "PRD-104",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 14,
+              "discount_pct": 0,
+              "revenue": 7560,
+              "cogs": 1540,
+              "profit": 6020,
+              "budget_revenue": 7257.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10076",
+              "order_date": "2025-10-11",
+              "customer_id": "CUS-04",
+              "product_id": "PRD-107",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 4,
+              "discount_pct": 0,
+              "revenue": 1840,
+              "cogs": 340,
+              "profit": 1500,
+              "budget_revenue": 1766.4,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10077",
+              "order_date": "2025-10-14",
+              "customer_id": "CUS-11",
+              "product_id": "PRD-110",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 6,
+              "discount_pct": 0.08,
+              "revenue": 2152.8,
+              "cogs": 1140,
+              "profit": 1012.8,
+              "budget_revenue": 2066.69,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10078",
+              "order_date": "2025-10-17",
+              "customer_id": "CUS-03",
+              "product_id": "PRD-101",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 7,
+              "discount_pct": 0.05,
+              "revenue": 5253.5,
+              "cogs": 2940,
+              "profit": 2313.5,
+              "budget_revenue": 5043.36,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10079",
+              "order_date": "2025-10-20",
+              "customer_id": "CUS-10",
+              "product_id": "PRD-104",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 9,
+              "discount_pct": 0,
+              "revenue": 4860,
+              "cogs": 990,
+              "profit": 3870,
+              "budget_revenue": 4665.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10080",
+              "order_date": "2025-10-23",
+              "customer_id": "CUS-02",
+              "product_id": "PRD-107",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 11,
+              "discount_pct": 0,
+              "revenue": 5060,
+              "cogs": 935,
+              "profit": 4125,
+              "budget_revenue": 4857.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10081",
+              "order_date": "2025-11-02",
+              "customer_id": "CUS-01",
+              "product_id": "PRD-103",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 12,
+              "discount_pct": 0.08,
+              "revenue": 14241.6,
+              "cogs": 8160,
+              "profit": 6081.6,
+              "budget_revenue": 13671.94,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10082",
+              "order_date": "2025-11-05",
+              "customer_id": "CUS-08",
+              "product_id": "PRD-106",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 13,
+              "discount_pct": 0,
+              "revenue": 6760,
+              "cogs": 3640,
+              "profit": 3120,
+              "budget_revenue": 6489.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10083",
+              "order_date": "2025-11-08",
+              "customer_id": "CUS-15",
+              "product_id": "PRD-109",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 3,
+              "discount_pct": 0,
+              "revenue": 1140,
+              "cogs": 210,
+              "profit": 930,
+              "budget_revenue": 1094.4,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10084",
+              "order_date": "2025-11-11",
+              "customer_id": "CUS-07",
+              "product_id": "PRD-112",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 5,
+              "discount_pct": 0,
+              "revenue": 1750,
+              "cogs": 300,
+              "profit": 1450,
+              "budget_revenue": 1680,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10085",
+              "order_date": "2025-11-14",
+              "customer_id": "CUS-14",
+              "product_id": "PRD-103",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 7,
+              "discount_pct": 0.08,
+              "revenue": 8307.6,
+              "cogs": 4760,
+              "profit": 3547.6,
+              "budget_revenue": 7975.3,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10086",
+              "order_date": "2025-11-17",
+              "customer_id": "CUS-06",
+              "product_id": "PRD-106",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 8,
+              "discount_pct": 0.05,
+              "revenue": 3952,
+              "cogs": 2240,
+              "profit": 1712,
+              "budget_revenue": 3793.92,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10087",
+              "order_date": "2025-11-20",
+              "customer_id": "CUS-13",
+              "product_id": "PRD-109",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 10,
+              "discount_pct": 0,
+              "revenue": 3800,
+              "cogs": 700,
+              "profit": 3100,
+              "budget_revenue": 3648,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10088",
+              "order_date": "2025-11-23",
+              "customer_id": "CUS-05",
+              "product_id": "PRD-112",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 12,
+              "discount_pct": 0,
+              "revenue": 4200,
+              "cogs": 720,
+              "profit": 3480,
+              "budget_revenue": 4032,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10089",
+              "order_date": "2025-12-02",
+              "customer_id": "CUS-04",
+              "product_id": "PRD-108",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 14,
+              "discount_pct": 0.08,
+              "revenue": 1481.2,
+              "cogs": 630,
+              "profit": 851.2,
+              "budget_revenue": 1421.95,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10090",
+              "order_date": "2025-12-05",
+              "customer_id": "CUS-11",
+              "product_id": "PRD-111",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 15,
+              "discount_pct": 0,
+              "revenue": 4335,
+              "cogs": 2025,
+              "profit": 2310,
+              "budget_revenue": 4161.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10091",
+              "order_date": "2025-12-08",
+              "customer_id": "CUS-03",
+              "product_id": "PRD-102",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 5,
+              "discount_pct": 0,
+              "revenue": 995,
+              "cogs": 475,
+              "profit": 520,
+              "budget_revenue": 955.2,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10092",
+              "order_date": "2025-12-11",
+              "customer_id": "CUS-10",
+              "product_id": "PRD-105",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 6,
+              "discount_pct": 0,
+              "revenue": 3720,
+              "cogs": 1860,
+              "profit": 1860,
+              "budget_revenue": 3571.2,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10093",
+              "order_date": "2025-12-14",
+              "customer_id": "CUS-02",
+              "product_id": "PRD-108",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 8,
+              "discount_pct": 0.08,
+              "revenue": 846.4,
+              "cogs": 360,
+              "profit": 486.4,
+              "budget_revenue": 812.54,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10094",
+              "order_date": "2025-12-17",
+              "customer_id": "CUS-09",
+              "product_id": "PRD-111",
+              "distributor_id": "DST-05",
+              "region": "Middle East",
+              "quantity": 10,
+              "discount_pct": 0.05,
+              "revenue": 2745.5,
+              "cogs": 1350,
+              "profit": 1395.5,
+              "budget_revenue": 2635.68,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10095",
+              "order_date": "2025-12-20",
+              "customer_id": "CUS-01",
+              "product_id": "PRD-102",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 12,
+              "discount_pct": 0,
+              "revenue": 2388,
+              "cogs": 1140,
+              "profit": 1248,
+              "budget_revenue": 2292.48,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10096",
+              "order_date": "2025-12-23",
+              "customer_id": "CUS-08",
+              "product_id": "PRD-105",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 14,
+              "discount_pct": 0,
+              "revenue": 8680,
+              "cogs": 4340,
+              "profit": 4340,
+              "budget_revenue": 8332.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10097",
+              "order_date": "2026-01-02",
+              "customer_id": "CUS-07",
+              "product_id": "PRD-101",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 18,
+              "discount_pct": 0.08,
+              "revenue": 13082.4,
+              "cogs": 7560,
+              "profit": 5522.4,
+              "budget_revenue": 12559.1,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10098",
+              "order_date": "2026-01-05",
+              "customer_id": "CUS-14",
+              "product_id": "PRD-104",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 3,
+              "discount_pct": 0,
+              "revenue": 1620,
+              "cogs": 330,
+              "profit": 1290,
+              "budget_revenue": 2073.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10099",
+              "order_date": "2026-01-08",
+              "customer_id": "CUS-06",
+              "product_id": "PRD-107",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 7,
+              "discount_pct": 0,
+              "revenue": 3220,
+              "cogs": 595,
+              "profit": 2625,
+              "budget_revenue": 3091.2,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10100",
+              "order_date": "2026-01-11",
+              "customer_id": "CUS-13",
+              "product_id": "PRD-110",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 9,
+              "discount_pct": 0,
+              "revenue": 3510,
+              "cogs": 1710,
+              "profit": 1800,
+              "budget_revenue": 3369.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10101",
+              "order_date": "2026-01-14",
+              "customer_id": "CUS-05",
+              "product_id": "PRD-101",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 11,
+              "discount_pct": 0.08,
+              "revenue": 7994.8,
+              "cogs": 4620,
+              "profit": 3374.8,
+              "budget_revenue": 7675.01,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10102",
+              "order_date": "2026-01-17",
+              "customer_id": "CUS-12",
+              "product_id": "PRD-104",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 14,
+              "discount_pct": 0.05,
+              "revenue": 7182,
+              "cogs": 1540,
+              "profit": 5642,
+              "budget_revenue": 6894.72,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10103",
+              "order_date": "2026-01-20",
+              "customer_id": "CUS-04",
+              "product_id": "PRD-107",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 10,
+              "discount_pct": 0,
+              "revenue": 4600,
+              "cogs": 850,
+              "profit": 3750,
+              "budget_revenue": 5888,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10104",
+              "order_date": "2026-01-23",
+              "customer_id": "CUS-11",
+              "product_id": "PRD-110",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 18,
+              "discount_pct": 0,
+              "revenue": 7020,
+              "cogs": 3420,
+              "profit": 3600,
+              "budget_revenue": 6739.2,
+              "order_status": "Delayed"
+            },
+            {
+              "order_id": "ORD-10105",
+              "order_date": "2026-02-02",
+              "customer_id": "CUS-10",
+              "product_id": "PRD-106",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 13,
+              "discount_pct": 0.08,
+              "revenue": 6219.2,
+              "cogs": 3640,
+              "profit": 2579.2,
+              "budget_revenue": 7960.58,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10106",
+              "order_date": "2026-02-05",
+              "customer_id": "CUS-02",
+              "product_id": "PRD-109",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 6,
+              "discount_pct": 0,
+              "revenue": 2280,
+              "cogs": 420,
+              "profit": 1860,
+              "budget_revenue": 2188.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10107",
+              "order_date": "2026-02-08",
+              "customer_id": "CUS-09",
+              "product_id": "PRD-112",
+              "distributor_id": "DST-05",
+              "region": "Middle East",
+              "quantity": 9,
+              "discount_pct": 0,
+              "revenue": 3150,
+              "cogs": 540,
+              "profit": 2610,
+              "budget_revenue": 3024,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10108",
+              "order_date": "2026-02-11",
+              "customer_id": "CUS-01",
+              "product_id": "PRD-103",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 7,
+              "discount_pct": 0,
+              "revenue": 9030,
+              "cogs": 4760,
+              "profit": 4270,
+              "budget_revenue": 11558.4,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10109",
+              "order_date": "2026-02-14",
+              "customer_id": "CUS-08",
+              "product_id": "PRD-106",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 14,
+              "discount_pct": 0.08,
+              "revenue": 6697.6,
+              "cogs": 3920,
+              "profit": 2777.6,
+              "budget_revenue": 6429.7,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10110",
+              "order_date": "2026-02-17",
+              "customer_id": "CUS-15",
+              "product_id": "PRD-109",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 16,
+              "discount_pct": 0.05,
+              "revenue": 5776,
+              "cogs": 1120,
+              "profit": 4656,
+              "budget_revenue": 5544.96,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10111",
+              "order_date": "2026-02-20",
+              "customer_id": "CUS-07",
+              "product_id": "PRD-112",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 18,
+              "discount_pct": 0,
+              "revenue": 6300,
+              "cogs": 1080,
+              "profit": 5220,
+              "budget_revenue": 6048,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10112",
+              "order_date": "2026-02-23",
+              "customer_id": "CUS-14",
+              "product_id": "PRD-103",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 13,
+              "discount_pct": 0,
+              "revenue": 16770,
+              "cogs": 8840,
+              "profit": 7930,
+              "budget_revenue": 21465.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10113",
+              "order_date": "2026-03-02",
+              "customer_id": "CUS-13",
+              "product_id": "PRD-111",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 5,
+              "discount_pct": 0.08,
+              "revenue": 1329.4,
+              "cogs": 675,
+              "profit": 654.4,
+              "budget_revenue": 1276.22,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10114",
+              "order_date": "2026-03-05",
+              "customer_id": "CUS-05",
+              "product_id": "PRD-102",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 8,
+              "discount_pct": 0,
+              "revenue": 1592,
+              "cogs": 760,
+              "profit": 832,
+              "budget_revenue": 1528.32,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10115",
+              "order_date": "2026-03-08",
+              "customer_id": "CUS-12",
+              "product_id": "PRD-105",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 10,
+              "discount_pct": 0,
+              "revenue": 6200,
+              "cogs": 3100,
+              "profit": 3100,
+              "budget_revenue": 5952,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10116",
+              "order_date": "2026-03-11",
+              "customer_id": "CUS-04",
+              "product_id": "PRD-108",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 8,
+              "discount_pct": 0,
+              "revenue": 920,
+              "cogs": 360,
+              "profit": 560,
+              "budget_revenue": 1177.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10117",
+              "order_date": "2026-03-14",
+              "customer_id": "CUS-11",
+              "product_id": "PRD-111",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 16,
+              "discount_pct": 0.08,
+              "revenue": 4254.08,
+              "cogs": 2160,
+              "profit": 2094.08,
+              "budget_revenue": 4083.92,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10118",
+              "order_date": "2026-03-17",
+              "customer_id": "CUS-03",
+              "product_id": "PRD-102",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 18,
+              "discount_pct": 0.05,
+              "revenue": 3402.9,
+              "cogs": 1710,
+              "profit": 1692.9,
+              "budget_revenue": 3266.78,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10119",
+              "order_date": "2026-03-20",
+              "customer_id": "CUS-10",
+              "product_id": "PRD-105",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 13,
+              "discount_pct": 0,
+              "revenue": 8060,
+              "cogs": 4030,
+              "profit": 4030,
+              "budget_revenue": 10316.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10120",
+              "order_date": "2026-03-23",
+              "customer_id": "CUS-02",
+              "product_id": "PRD-108",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 5,
+              "discount_pct": 0,
+              "revenue": 575,
+              "cogs": 225,
+              "profit": 350,
+              "budget_revenue": 552,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10121",
+              "order_date": "2026-04-02",
+              "customer_id": "CUS-01",
+              "product_id": "PRD-104",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 4,
+              "discount_pct": 0.08,
+              "revenue": 1987.2,
+              "cogs": 440,
+              "profit": 1547.2,
+              "budget_revenue": 2543.62,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10122",
+              "order_date": "2026-04-05",
+              "customer_id": "CUS-08",
+              "product_id": "PRD-107",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 9,
+              "discount_pct": 0,
+              "revenue": 4140,
+              "cogs": 765,
+              "profit": 3375,
+              "budget_revenue": 3974.4,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10123",
+              "order_date": "2026-04-08",
+              "customer_id": "CUS-15",
+              "product_id": "PRD-110",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 12,
+              "discount_pct": 0,
+              "revenue": 4680,
+              "cogs": 2280,
+              "profit": 2400,
+              "budget_revenue": 4492.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10124",
+              "order_date": "2026-04-11",
+              "customer_id": "CUS-07",
+              "product_id": "PRD-101",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 15,
+              "discount_pct": 0,
+              "revenue": 11850,
+              "cogs": 6300,
+              "profit": 5550,
+              "budget_revenue": 11376,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10125",
+              "order_date": "2026-04-14",
+              "customer_id": "CUS-14",
+              "product_id": "PRD-104",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 11,
+              "discount_pct": 0.08,
+              "revenue": 5464.8,
+              "cogs": 1210,
+              "profit": 4254.8,
+              "budget_revenue": 6994.94,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10126",
+              "order_date": "2026-04-17",
+              "customer_id": "CUS-06",
+              "product_id": "PRD-107",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 20,
+              "discount_pct": 0.05,
+              "revenue": 8740,
+              "cogs": 1700,
+              "profit": 7040,
+              "budget_revenue": 8390.4,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10127",
+              "order_date": "2026-04-20",
+              "customer_id": "CUS-13",
+              "product_id": "PRD-110",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 22,
+              "discount_pct": 0,
+              "revenue": 8580,
+              "cogs": 4180,
+              "profit": 4400,
+              "budget_revenue": 8236.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10128",
+              "order_date": "2026-04-23",
+              "customer_id": "CUS-05",
+              "product_id": "PRD-101",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 7,
+              "discount_pct": 0,
+              "revenue": 5530,
+              "cogs": 2940,
+              "profit": 2590,
+              "budget_revenue": 5308.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10129",
+              "order_date": "2026-05-02",
+              "customer_id": "CUS-04",
+              "product_id": "PRD-109",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 5,
+              "discount_pct": 0.08,
+              "revenue": 1748,
+              "cogs": 350,
+              "profit": 1398,
+              "budget_revenue": 2237.44,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10130",
+              "order_date": "2026-05-05",
+              "customer_id": "CUS-11",
+              "product_id": "PRD-112",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 10,
+              "discount_pct": 0,
+              "revenue": 3500,
+              "cogs": 600,
+              "profit": 2900,
+              "budget_revenue": 3360,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10131",
+              "order_date": "2026-05-08",
+              "customer_id": "CUS-03",
+              "product_id": "PRD-103",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 13,
+              "discount_pct": 0,
+              "revenue": 16770,
+              "cogs": 8840,
+              "profit": 7930,
+              "budget_revenue": 16099.2,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10132",
+              "order_date": "2026-05-11",
+              "customer_id": "CUS-10",
+              "product_id": "PRD-106",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 10,
+              "discount_pct": 0,
+              "revenue": 5200,
+              "cogs": 2800,
+              "profit": 2400,
+              "budget_revenue": 6656,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10133",
+              "order_date": "2026-05-14",
+              "customer_id": "CUS-02",
+              "product_id": "PRD-109",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 18,
+              "discount_pct": 0.08,
+              "revenue": 6292.8,
+              "cogs": 1260,
+              "profit": 5032.8,
+              "budget_revenue": 6041.09,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10134",
+              "order_date": "2026-05-17",
+              "customer_id": "CUS-09",
+              "product_id": "PRD-112",
+              "distributor_id": "DST-05",
+              "region": "Middle East",
+              "quantity": 21,
+              "discount_pct": 0.05,
+              "revenue": 6982.5,
+              "cogs": 1260,
+              "profit": 5722.5,
+              "budget_revenue": 6703.2,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10135",
+              "order_date": "2026-05-20",
+              "customer_id": "CUS-01",
+              "product_id": "PRD-103",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 3,
+              "discount_pct": 0,
+              "revenue": 3870,
+              "cogs": 2040,
+              "profit": 1830,
+              "budget_revenue": 4953.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10136",
+              "order_date": "2026-05-23",
+              "customer_id": "CUS-08",
+              "product_id": "PRD-106",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 8,
+              "discount_pct": 0,
+              "revenue": 4160,
+              "cogs": 2240,
+              "profit": 1920,
+              "budget_revenue": 3993.6,
+              "order_status": "Delayed"
+            },
+            {
+              "order_id": "ORD-10137",
+              "order_date": "2026-06-02",
+              "customer_id": "CUS-07",
+              "product_id": "PRD-102",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 9,
+              "discount_pct": 0.08,
+              "revenue": 1647.72,
+              "cogs": 855,
+              "profit": 792.72,
+              "budget_revenue": 1581.81,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10138",
+              "order_date": "2026-06-05",
+              "customer_id": "CUS-14",
+              "product_id": "PRD-105",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 7,
+              "discount_pct": 0,
+              "revenue": 4340,
+              "cogs": 2170,
+              "profit": 2170,
+              "budget_revenue": 5555.2,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10139",
+              "order_date": "2026-06-08",
+              "customer_id": "CUS-06",
+              "product_id": "PRD-108",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 14,
+              "discount_pct": 0,
+              "revenue": 1610,
+              "cogs": 630,
+              "profit": 980,
+              "budget_revenue": 1545.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10140",
+              "order_date": "2026-06-11",
+              "customer_id": "CUS-13",
+              "product_id": "PRD-111",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 16,
+              "discount_pct": 0,
+              "revenue": 4624,
+              "cogs": 2160,
+              "profit": 2464,
+              "budget_revenue": 4439.04,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10141",
+              "order_date": "2026-06-14",
+              "customer_id": "CUS-05",
+              "product_id": "PRD-102",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 18,
+              "discount_pct": 0.08,
+              "revenue": 3295.44,
+              "cogs": 1710,
+              "profit": 1585.44,
+              "budget_revenue": 3163.62,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10142",
+              "order_date": "2026-06-17",
+              "customer_id": "CUS-12",
+              "product_id": "PRD-105",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 21,
+              "discount_pct": 0.05,
+              "revenue": 12369,
+              "cogs": 6510,
+              "profit": 5859,
+              "budget_revenue": 11874.24,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10143",
+              "order_date": "2026-06-20",
+              "customer_id": "CUS-04",
+              "product_id": "PRD-108",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 4,
+              "discount_pct": 0,
+              "revenue": 460,
+              "cogs": 180,
+              "profit": 280,
+              "budget_revenue": 588.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10144",
+              "order_date": "2026-06-23",
+              "customer_id": "CUS-11",
+              "product_id": "PRD-111",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 9,
+              "discount_pct": 0,
+              "revenue": 2601,
+              "cogs": 1215,
+              "profit": 1386,
+              "budget_revenue": 2496.96,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10145",
+              "order_date": "2026-07-02",
+              "customer_id": "CUS-10",
+              "product_id": "PRD-107",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 6,
+              "discount_pct": 0.08,
+              "revenue": 2539.2,
+              "cogs": 510,
+              "profit": 2029.2,
+              "budget_revenue": 3250.18,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10146",
+              "order_date": "2026-07-05",
+              "customer_id": "CUS-02",
+              "product_id": "PRD-110",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 11,
+              "discount_pct": 0,
+              "revenue": 4290,
+              "cogs": 2090,
+              "profit": 2200,
+              "budget_revenue": 4118.4,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10147",
+              "order_date": "2026-07-08",
+              "customer_id": "CUS-09",
+              "product_id": "PRD-101",
+              "distributor_id": "DST-05",
+              "region": "Middle East",
+              "quantity": 14,
+              "discount_pct": 0,
+              "revenue": 11060,
+              "cogs": 5880,
+              "profit": 5180,
+              "budget_revenue": 10617.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10148",
+              "order_date": "2026-07-11",
+              "customer_id": "CUS-01",
+              "product_id": "PRD-104",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 10,
+              "discount_pct": 0,
+              "revenue": 5400,
+              "cogs": 1100,
+              "profit": 4300,
+              "budget_revenue": 6912,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10149",
+              "order_date": "2026-07-14",
+              "customer_id": "CUS-08",
+              "product_id": "PRD-107",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 18,
+              "discount_pct": 0.08,
+              "revenue": 7617.6,
+              "cogs": 1530,
+              "profit": 6087.6,
+              "budget_revenue": 7312.9,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10150",
+              "order_date": "2026-07-17",
+              "customer_id": "CUS-15",
+              "product_id": "PRD-110",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 5,
+              "discount_pct": 0.05,
+              "revenue": 1852.5,
+              "cogs": 950,
+              "profit": 902.5,
+              "budget_revenue": 1778.4,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10151",
+              "order_date": "2026-07-20",
+              "customer_id": "CUS-07",
+              "product_id": "PRD-101",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 7,
+              "discount_pct": 0,
+              "revenue": 5530,
+              "cogs": 2940,
+              "profit": 2590,
+              "budget_revenue": 5308.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10152",
+              "order_date": "2026-07-23",
+              "customer_id": "CUS-14",
+              "product_id": "PRD-104",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 6,
+              "discount_pct": 0,
+              "revenue": 3240,
+              "cogs": 660,
+              "profit": 2580,
+              "budget_revenue": 4147.2,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10153",
+              "order_date": "2026-08-02",
+              "customer_id": "CUS-13",
+              "product_id": "PRD-112",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 9,
+              "discount_pct": 0.08,
+              "revenue": 2898,
+              "cogs": 540,
+              "profit": 2358,
+              "budget_revenue": 2782.08,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10154",
+              "order_date": "2026-08-05",
+              "customer_id": "CUS-05",
+              "product_id": "PRD-103",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 12,
+              "discount_pct": 0,
+              "revenue": 15480,
+              "cogs": 8160,
+              "profit": 7320,
+              "budget_revenue": 14860.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10155",
+              "order_date": "2026-08-08",
+              "customer_id": "CUS-12",
+              "product_id": "PRD-106",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 14,
+              "discount_pct": 0,
+              "revenue": 7280,
+              "cogs": 3920,
+              "profit": 3360,
+              "budget_revenue": 6988.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10156",
+              "order_date": "2026-08-11",
+              "customer_id": "CUS-04",
+              "product_id": "PRD-109",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 10,
+              "discount_pct": 0,
+              "revenue": 3800,
+              "cogs": 700,
+              "profit": 3100,
+              "budget_revenue": 4864,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10157",
+              "order_date": "2026-08-14",
+              "customer_id": "CUS-11",
+              "product_id": "PRD-112",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 18,
+              "discount_pct": 0.08,
+              "revenue": 5796,
+              "cogs": 1080,
+              "profit": 4716,
+              "budget_revenue": 5564.16,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10158",
+              "order_date": "2026-08-17",
+              "customer_id": "CUS-03",
+              "product_id": "PRD-103",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 5,
+              "discount_pct": 0.05,
+              "revenue": 6127.5,
+              "cogs": 3400,
+              "profit": 2727.5,
+              "budget_revenue": 5882.4,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10159",
+              "order_date": "2026-08-20",
+              "customer_id": "CUS-10",
+              "product_id": "PRD-106",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 5,
+              "discount_pct": 0,
+              "revenue": 2600,
+              "cogs": 1400,
+              "profit": 1200,
+              "budget_revenue": 3328,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10160",
+              "order_date": "2026-08-23",
+              "customer_id": "CUS-02",
+              "product_id": "PRD-109",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 9,
+              "discount_pct": 0,
+              "revenue": 3420,
+              "cogs": 630,
+              "profit": 2790,
+              "budget_revenue": 3283.2,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10161",
+              "order_date": "2026-09-02",
+              "customer_id": "CUS-01",
+              "product_id": "PRD-105",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 6,
+              "discount_pct": 0.08,
+              "revenue": 3422.4,
+              "cogs": 1860,
+              "profit": 1562.4,
+              "budget_revenue": 4380.67,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10162",
+              "order_date": "2026-09-05",
+              "customer_id": "CUS-08",
+              "product_id": "PRD-108",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 12,
+              "discount_pct": 0,
+              "revenue": 1380,
+              "cogs": 540,
+              "profit": 840,
+              "budget_revenue": 1324.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10163",
+              "order_date": "2026-09-08",
+              "customer_id": "CUS-15",
+              "product_id": "PRD-111",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 14,
+              "discount_pct": 0,
+              "revenue": 4046,
+              "cogs": 1890,
+              "profit": 2156,
+              "budget_revenue": 3884.16,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10164",
+              "order_date": "2026-09-11",
+              "customer_id": "CUS-07",
+              "product_id": "PRD-102",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 16,
+              "discount_pct": 0,
+              "revenue": 3184,
+              "cogs": 1520,
+              "profit": 1664,
+              "budget_revenue": 3056.64,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10165",
+              "order_date": "2026-09-14",
+              "customer_id": "CUS-14",
+              "product_id": "PRD-105",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 2,
+              "discount_pct": 0.08,
+              "revenue": 1140.8,
+              "cogs": 620,
+              "profit": 520.8,
+              "budget_revenue": 1460.22,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10166",
+              "order_date": "2026-09-17",
+              "customer_id": "CUS-06",
+              "product_id": "PRD-108",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 6,
+              "discount_pct": 0.05,
+              "revenue": 655.5,
+              "cogs": 270,
+              "profit": 385.5,
+              "budget_revenue": 629.28,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10167",
+              "order_date": "2026-09-20",
+              "customer_id": "CUS-13",
+              "product_id": "PRD-111",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 8,
+              "discount_pct": 0,
+              "revenue": 2312,
+              "cogs": 1080,
+              "profit": 1232,
+              "budget_revenue": 2219.52,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10168",
+              "order_date": "2026-09-23",
+              "customer_id": "CUS-05",
+              "product_id": "PRD-102",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 10,
+              "discount_pct": 0,
+              "revenue": 1990,
+              "cogs": 950,
+              "profit": 1040,
+              "budget_revenue": 1910.4,
+              "order_status": "Delayed"
+            },
+            {
+              "order_id": "ORD-10169",
+              "order_date": "2026-10-02",
+              "customer_id": "CUS-04",
+              "product_id": "PRD-110",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 7,
+              "discount_pct": 0.08,
+              "revenue": 2511.6,
+              "cogs": 1330,
+              "profit": 1181.6,
+              "budget_revenue": 3214.85,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10170",
+              "order_date": "2026-10-05",
+              "customer_id": "CUS-11",
+              "product_id": "PRD-101",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 12,
+              "discount_pct": 0,
+              "revenue": 9480,
+              "cogs": 5040,
+              "profit": 4440,
+              "budget_revenue": 9100.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10171",
+              "order_date": "2026-10-08",
+              "customer_id": "CUS-03",
+              "product_id": "PRD-104",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 14,
+              "discount_pct": 0,
+              "revenue": 7560,
+              "cogs": 1540,
+              "profit": 6020,
+              "budget_revenue": 7257.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10172",
+              "order_date": "2026-10-11",
+              "customer_id": "CUS-10",
+              "product_id": "PRD-107",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 10,
+              "discount_pct": 0,
+              "revenue": 4600,
+              "cogs": 850,
+              "profit": 3750,
+              "budget_revenue": 5888,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10173",
+              "order_date": "2026-10-14",
+              "customer_id": "CUS-02",
+              "product_id": "PRD-110",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 5,
+              "discount_pct": 0.08,
+              "revenue": 1794,
+              "cogs": 950,
+              "profit": 844,
+              "budget_revenue": 1722.24,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10174",
+              "order_date": "2026-10-17",
+              "customer_id": "CUS-09",
+              "product_id": "PRD-101",
+              "distributor_id": "DST-05",
+              "region": "Middle East",
+              "quantity": 7,
+              "discount_pct": 0.05,
+              "revenue": 5253.5,
+              "cogs": 2940,
+              "profit": 2313.5,
+              "budget_revenue": 5043.36,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10175",
+              "order_date": "2026-10-20",
+              "customer_id": "CUS-01",
+              "product_id": "PRD-104",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 5,
+              "discount_pct": 0,
+              "revenue": 2700,
+              "cogs": 550,
+              "profit": 2150,
+              "budget_revenue": 3456,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10176",
+              "order_date": "2026-10-23",
+              "customer_id": "CUS-08",
+              "product_id": "PRD-107",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 11,
+              "discount_pct": 0,
+              "revenue": 5060,
+              "cogs": 935,
+              "profit": 4125,
+              "budget_revenue": 4857.6,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10177",
+              "order_date": "2026-11-02",
+              "customer_id": "CUS-07",
+              "product_id": "PRD-103",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 12,
+              "discount_pct": 0.08,
+              "revenue": 14241.6,
+              "cogs": 8160,
+              "profit": 6081.6,
+              "budget_revenue": 13671.94,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10178",
+              "order_date": "2026-11-05",
+              "customer_id": "CUS-14",
+              "product_id": "PRD-106",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 9,
+              "discount_pct": 0,
+              "revenue": 4680,
+              "cogs": 2520,
+              "profit": 2160,
+              "budget_revenue": 5990.4,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10179",
+              "order_date": "2026-11-08",
+              "customer_id": "CUS-06",
+              "product_id": "PRD-109",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 16,
+              "discount_pct": 0,
+              "revenue": 6080,
+              "cogs": 1120,
+              "profit": 4960,
+              "budget_revenue": 5836.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10180",
+              "order_date": "2026-11-11",
+              "customer_id": "CUS-13",
+              "product_id": "PRD-112",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 4,
+              "discount_pct": 0,
+              "revenue": 1400,
+              "cogs": 240,
+              "profit": 1160,
+              "budget_revenue": 1344,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10181",
+              "order_date": "2026-11-14",
+              "customer_id": "CUS-05",
+              "product_id": "PRD-103",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 6,
+              "discount_pct": 0.08,
+              "revenue": 7120.8,
+              "cogs": 4080,
+              "profit": 3040.8,
+              "budget_revenue": 6835.97,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10182",
+              "order_date": "2026-11-17",
+              "customer_id": "CUS-12",
+              "product_id": "PRD-106",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 8,
+              "discount_pct": 0.05,
+              "revenue": 3952,
+              "cogs": 2240,
+              "profit": 1712,
+              "budget_revenue": 3793.92,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10183",
+              "order_date": "2026-11-20",
+              "customer_id": "CUS-04",
+              "product_id": "PRD-109",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 6,
+              "discount_pct": 0,
+              "revenue": 2280,
+              "cogs": 420,
+              "profit": 1860,
+              "budget_revenue": 2918.4,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10184",
+              "order_date": "2026-11-23",
+              "customer_id": "CUS-11",
+              "product_id": "PRD-112",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 12,
+              "discount_pct": 0,
+              "revenue": 4200,
+              "cogs": 720,
+              "profit": 3480,
+              "budget_revenue": 4032,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10185",
+              "order_date": "2026-12-02",
+              "customer_id": "CUS-10",
+              "product_id": "PRD-108",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 8,
+              "discount_pct": 0.08,
+              "revenue": 846.4,
+              "cogs": 360,
+              "profit": 486.4,
+              "budget_revenue": 1083.39,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10186",
+              "order_date": "2026-12-05",
+              "customer_id": "CUS-02",
+              "product_id": "PRD-111",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 16,
+              "discount_pct": 0,
+              "revenue": 4624,
+              "cogs": 2160,
+              "profit": 2464,
+              "budget_revenue": 4439.04,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10187",
+              "order_date": "2026-12-08",
+              "customer_id": "CUS-09",
+              "product_id": "PRD-102",
+              "distributor_id": "DST-05",
+              "region": "Middle East",
+              "quantity": 18,
+              "discount_pct": 0,
+              "revenue": 3582,
+              "cogs": 1710,
+              "profit": 1872,
+              "budget_revenue": 3438.72,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10188",
+              "order_date": "2026-12-11",
+              "customer_id": "CUS-01",
+              "product_id": "PRD-105",
+              "distributor_id": "DST-06",
+              "region": "North America",
+              "quantity": 3,
+              "discount_pct": 0,
+              "revenue": 1860,
+              "cogs": 930,
+              "profit": 930,
+              "budget_revenue": 2380.8,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10189",
+              "order_date": "2026-12-14",
+              "customer_id": "CUS-08",
+              "product_id": "PRD-108",
+              "distributor_id": "DST-02",
+              "region": "Europe",
+              "quantity": 7,
+              "discount_pct": 0.08,
+              "revenue": 740.6,
+              "cogs": 315,
+              "profit": 425.6,
+              "budget_revenue": 710.98,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10190",
+              "order_date": "2026-12-17",
+              "customer_id": "CUS-15",
+              "product_id": "PRD-111",
+              "distributor_id": "DST-01",
+              "region": "North America",
+              "quantity": 9,
+              "discount_pct": 0.05,
+              "revenue": 2470.95,
+              "cogs": 1215,
+              "profit": 1255.95,
+              "budget_revenue": 2372.11,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10191",
+              "order_date": "2026-12-20",
+              "customer_id": "CUS-07",
+              "product_id": "PRD-102",
+              "distributor_id": "DST-03",
+              "region": "Asia Pacific",
+              "quantity": 11,
+              "discount_pct": 0,
+              "revenue": 2189,
+              "cogs": 1045,
+              "profit": 1144,
+              "budget_revenue": 2101.44,
+              "order_status": "Delivered"
+            },
+            {
+              "order_id": "ORD-10192",
+              "order_date": "2026-12-23",
+              "customer_id": "CUS-14",
+              "product_id": "PRD-105",
+              "distributor_id": "DST-04",
+              "region": "Latin America",
+              "quantity": 8,
+              "discount_pct": 0,
+              "revenue": 4960,
+              "cogs": 2480,
+              "profit": 2480,
+              "budget_revenue": 6348.8,
+              "order_status": "Delivered"
+            }
+          ],
+          "rowCount": 192,
+          "profile": {
+            "rowCount": 192,
+            "columnCount": 13,
+            "duplicateRows": 0,
+            "totalMissingCells": 0,
+            "completenessPercent": 100,
+            "columns": [
+              {
+                "name": "order_id",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 192,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "ORD-10001",
+                    "count": 1
+                  },
+                  {
+                    "value": "ORD-10002",
+                    "count": 1
+                  },
+                  {
+                    "value": "ORD-10003",
+                    "count": 1
+                  },
+                  {
+                    "value": "ORD-10004",
+                    "count": 1
+                  },
+                  {
+                    "value": "ORD-10005",
+                    "count": 1
+                  },
+                  {
+                    "value": "ORD-10006",
+                    "count": 1
+                  }
+                ],
+                "sampleValues": [
+                  "ORD-10001",
+                  "ORD-10002",
+                  "ORD-10003",
+                  "ORD-10004",
+                  "ORD-10005"
+                ],
+                "isPrimaryKeyCandidate": true
+              },
+              {
+                "name": "order_date",
+                "type": "date",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 192,
+                "min": "2025-01-02",
+                "max": "2026-12-23",
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "2025-01-02",
+                    "count": 1
+                  },
+                  {
+                    "value": "2025-01-05",
+                    "count": 1
+                  },
+                  {
+                    "value": "2025-01-08",
+                    "count": 1
+                  },
+                  {
+                    "value": "2025-01-11",
+                    "count": 1
+                  },
+                  {
+                    "value": "2025-01-14",
+                    "count": 1
+                  },
+                  {
+                    "value": "2025-01-17",
+                    "count": 1
+                  }
+                ],
+                "sampleValues": [
+                  "2025-01-02",
+                  "2025-01-05",
+                  "2025-01-08",
+                  "2025-01-11",
+                  "2025-01-14"
+                ],
+                "isPrimaryKeyCandidate": false
+              },
+              {
+                "name": "customer_id",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 15,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "CUS-01",
+                    "count": 15
+                  },
+                  {
+                    "value": "CUS-08",
+                    "count": 15
+                  },
+                  {
+                    "value": "CUS-07",
+                    "count": 15
+                  },
+                  {
+                    "value": "CUS-14",
+                    "count": 15
+                  },
+                  {
+                    "value": "CUS-13",
+                    "count": 14
+                  },
+                  {
+                    "value": "CUS-05",
+                    "count": 14
+                  }
+                ],
+                "sampleValues": [
+                  "CUS-01",
+                  "CUS-08",
+                  "CUS-15",
+                  "CUS-07",
+                  "CUS-14"
+                ],
+                "isPrimaryKeyCandidate": false
+              },
+              {
+                "name": "product_id",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 12,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "PRD-101",
+                    "count": 16
+                  },
+                  {
+                    "value": "PRD-104",
+                    "count": 16
+                  },
+                  {
+                    "value": "PRD-107",
+                    "count": 16
+                  },
+                  {
+                    "value": "PRD-110",
+                    "count": 16
+                  },
+                  {
+                    "value": "PRD-106",
+                    "count": 16
+                  },
+                  {
+                    "value": "PRD-109",
+                    "count": 16
+                  }
+                ],
+                "sampleValues": [
+                  "PRD-101",
+                  "PRD-104",
+                  "PRD-107",
+                  "PRD-110",
+                  "PRD-101"
+                ],
+                "isPrimaryKeyCandidate": false
+              },
+              {
+                "name": "distributor_id",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 6,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "DST-02",
+                    "count": 57
+                  },
+                  {
+                    "value": "DST-01",
+                    "count": 34
+                  },
+                  {
+                    "value": "DST-03",
+                    "count": 33
+                  },
+                  {
+                    "value": "DST-06",
+                    "count": 29
+                  },
+                  {
+                    "value": "DST-04",
+                    "count": 29
+                  },
+                  {
+                    "value": "DST-05",
+                    "count": 10
+                  }
+                ],
+                "sampleValues": [
+                  "DST-06",
+                  "DST-02",
+                  "DST-01",
+                  "DST-03",
+                  "DST-04"
+                ],
+                "isPrimaryKeyCandidate": false
+              },
+              {
+                "name": "region",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 5,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "North America",
+                    "count": 63
+                  },
+                  {
+                    "value": "Europe",
+                    "count": 57
+                  },
+                  {
+                    "value": "Asia Pacific",
+                    "count": 33
+                  },
+                  {
+                    "value": "Latin America",
+                    "count": 29
+                  },
+                  {
+                    "value": "Middle East",
+                    "count": 10
+                  }
+                ],
+                "sampleValues": [
+                  "North America",
+                  "Europe",
+                  "North America",
+                  "Asia Pacific",
+                  "Latin America"
+                ],
+                "isPrimaryKeyCandidate": false
+              },
+              {
+                "name": "quantity",
+                "type": "integer",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 20,
+                "min": 2,
+                "max": 22,
+                "mean": 10.4427,
+                "median": 10,
+                "stdDev": 4.4846,
+                "topValues": [
+                  {
+                    "value": "10",
+                    "count": 20
+                  },
+                  {
+                    "value": "12",
+                    "count": 18
+                  },
+                  {
+                    "value": "14",
+                    "count": 18
+                  },
+                  {
+                    "value": "8",
+                    "count": 17
+                  },
+                  {
+                    "value": "5",
+                    "count": 17
+                  },
+                  {
+                    "value": "7",
+                    "count": 14
+                  }
+                ],
+                "sampleValues": [
+                  4,
+                  6,
+                  8,
+                  10,
+                  12
+                ],
+                "isPrimaryKeyCandidate": false
+              },
+              {
+                "name": "discount_pct",
+                "type": "number",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 3,
+                "min": 0,
+                "max": 0.08,
+                "mean": 0.0263,
+                "median": 0,
+                "stdDev": 0.035,
+                "topValues": [
+                  {
+                    "value": "0",
+                    "count": 120
+                  },
+                  {
+                    "value": "0.08",
+                    "count": 48
+                  },
+                  {
+                    "value": "0.05",
+                    "count": 24
+                  }
+                ],
+                "sampleValues": [
+                  0.08,
+                  0,
+                  0,
+                  0,
+                  0.08
+                ],
+                "isPrimaryKeyCandidate": false
+              },
+              {
+                "name": "revenue",
+                "type": "number",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 143,
+                "min": 460,
+                "max": 18060,
+                "mean": 4903.2536,
+                "median": 4150,
+                "stdDev": 3468.9003,
+                "topValues": [
+                  {
+                    "value": "1610",
+                    "count": 4
+                  },
+                  {
+                    "value": "4680",
+                    "count": 4
+                  },
+                  {
+                    "value": "15480",
+                    "count": 3
+                  },
+                  {
+                    "value": "5060",
+                    "count": 3
+                  },
+                  {
+                    "value": "4200",
+                    "count": 3
+                  },
+                  {
+                    "value": "4624",
+                    "count": 3
+                  }
+                ],
+                "sampleValues": [
+                  2907.2,
+                  3240,
+                  3680,
+                  3900,
+                  8721.6
+                ],
+                "isPrimaryKeyCandidate": false
+              },
+              {
+                "name": "cogs",
+                "type": "integer",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 97,
+                "min": 180,
+                "max": 9520,
+                "mean": 2070.2604,
+                "median": 1350,
+                "stdDev": 1981.7573,
+                "topValues": [
+                  {
+                    "value": "630",
+                    "count": 6
+                  },
+                  {
+                    "value": "8160",
+                    "count": 5
+                  },
+                  {
+                    "value": "1140",
+                    "count": 5
+                  },
+                  {
+                    "value": "2160",
+                    "count": 5
+                  },
+                  {
+                    "value": "1710",
+                    "count": 5
+                  },
+                  {
+                    "value": "950",
+                    "count": 5
+                  }
+                ],
+                "sampleValues": [
+                  1680,
+                  660,
+                  680,
+                  1900,
+                  5040
+                ],
+                "isPrimaryKeyCandidate": false
+              },
+              {
+                "name": "profit",
+                "type": "number",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 140,
+                "min": 280,
+                "max": 8540,
+                "mean": 2832.9932,
+                "median": 2464,
+                "stdDev": 1855.1726,
+                "topValues": [
+                  {
+                    "value": "3100",
+                    "count": 4
+                  },
+                  {
+                    "value": "7320",
+                    "count": 3
+                  },
+                  {
+                    "value": "980",
+                    "count": 3
+                  },
+                  {
+                    "value": "4125",
+                    "count": 3
+                  },
+                  {
+                    "value": "3480",
+                    "count": 3
+                  },
+                  {
+                    "value": "2464",
+                    "count": 3
+                  }
+                ],
+                "sampleValues": [
+                  1227.2,
+                  2580,
+                  3000,
+                  2000,
+                  3681.6
+                ],
+                "isPrimaryKeyCandidate": false
+              },
+              {
+                "name": "budget_revenue",
+                "type": "number",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 151,
+                "min": 552,
+                "max": 21465.6,
+                "mean": 4901.9062,
+                "median": 4032,
+                "stdDev": 3472.0716,
+                "topValues": [
+                  {
+                    "value": "1545.6",
+                    "count": 4
+                  },
+                  {
+                    "value": "14860.8",
+                    "count": 3
+                  },
+                  {
+                    "value": "4857.6",
+                    "count": 3
+                  },
+                  {
+                    "value": "4032",
+                    "count": 3
+                  },
+                  {
+                    "value": "4492.8",
+                    "count": 3
+                  },
+                  {
+                    "value": "4439.04",
+                    "count": 3
+                  }
+                ],
+                "sampleValues": [
+                  2790.91,
+                  3110.4,
+                  3532.8,
+                  3744,
+                  8372.74
+                ],
+                "isPrimaryKeyCandidate": false
+              },
+              {
+                "name": "order_status",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 2,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "Delivered",
+                    "count": 186
+                  },
+                  {
+                    "value": "Delayed",
+                    "count": 6
+                  }
+                ],
+                "sampleValues": [
+                  "Delivered",
+                  "Delivered",
+                  "Delivered",
+                  "Delivered",
+                  "Delivered"
+                ],
+                "isPrimaryKeyCandidate": false
+              }
+            ]
+          },
+          "transforms": [],
+          "undoSnapshots": [],
+          "redoSnapshots": [],
+          "lineage": {
+            "sourceType": "Demonstration Sample Dataset",
+            "fileName": "sales_transactions_sample.csv",
+            "importedAt": "2026-12-17T09:46:47.859Z",
+            "importedBy": "Workspace Seed",
+            "refreshHistory": [
+              {
+                "timestamp": "2026-12-17T09:46:47.859Z",
+                "rowsLoaded": 192,
+                "mode": "full",
+                "note": "Initial demonstration dataset provisioned"
+              }
+            ]
+          },
+          "isSample": true,
+          "createdAt": "2026-12-17T09:46:47.859Z",
+          "updatedAt": "2026-12-17T09:46:47.859Z"
+        },
+        {
+          "id": "ds_customers",
+          "name": "Customers",
+          "tableName": "customers",
+          "sourceType": "sample",
+          "fileName": "customers_sample.csv",
+          "role": "dimension",
+          "primaryKey": [
+            "customer_id"
+          ],
+          "columns": [
+            {
+              "name": "customer_id",
+              "type": "string"
+            },
+            {
+              "name": "customer_name",
+              "type": "string"
+            },
+            {
+              "name": "segment",
+              "type": "string"
+            },
+            {
+              "name": "region",
+              "type": "string"
+            },
+            {
+              "name": "country",
+              "type": "string"
+            },
+            {
+              "name": "city",
+              "type": "string"
+            }
+          ],
+          "rows": [
+            {
+              "customer_id": "CUS-01",
+              "customer_name": "Northstar Logistics",
+              "segment": "Enterprise",
+              "region": "North America",
+              "country": "United States",
+              "city": "Chicago"
+            },
+            {
+              "customer_id": "CUS-02",
+              "customer_name": "Kestrel Manufacturing",
+              "segment": "Enterprise",
+              "region": "Europe",
+              "country": "Germany",
+              "city": "Munich"
+            },
+            {
+              "customer_id": "CUS-03",
+              "customer_name": "Pacific Grid Utilities",
+              "segment": "Enterprise",
+              "region": "Asia Pacific",
+              "country": "Singapore",
+              "city": "Singapore"
+            },
+            {
+              "customer_id": "CUS-04",
+              "customer_name": "Vanguard Retail Group",
+              "segment": "Mid-Market",
+              "region": "North America",
+              "country": "Canada",
+              "city": "Toronto"
+            },
+            {
+              "customer_id": "CUS-05",
+              "customer_name": "Helios Energy Corp",
+              "segment": "Enterprise",
+              "region": "Europe",
+              "country": "United Kingdom",
+              "city": "London"
+            },
+            {
+              "customer_id": "CUS-06",
+              "customer_name": "Solis Healthcare Network",
+              "segment": "Mid-Market",
+              "region": "North America",
+              "country": "United States",
+              "city": "Boston"
+            },
+            {
+              "customer_id": "CUS-07",
+              "customer_name": "Apex Freight Partners",
+              "segment": "SMB",
+              "region": "Asia Pacific",
+              "country": "Australia",
+              "city": "Sydney"
+            },
+            {
+              "customer_id": "CUS-08",
+              "customer_name": "Alpen Precision GmbH",
+              "segment": "Mid-Market",
+              "region": "Europe",
+              "country": "Switzerland",
+              "city": "Zurich"
+            },
+            {
+              "customer_id": "CUS-09",
+              "customer_name": "Crescent Telecom Ltd",
+              "segment": "Enterprise",
+              "region": "Middle East",
+              "country": "UAE",
+              "city": "Dubai"
+            },
+            {
+              "customer_id": "CUS-10",
+              "customer_name": "Meridian Cold Chain",
+              "segment": "Mid-Market",
+              "region": "Latin America",
+              "country": "Brazil",
+              "city": "Sao Paulo"
+            },
+            {
+              "customer_id": "CUS-11",
+              "customer_name": "Harborview Port Authority",
+              "segment": "Enterprise",
+              "region": "North America",
+              "country": "United States",
+              "city": "Seattle"
+            },
+            {
+              "customer_id": "CUS-12",
+              "customer_name": "Sakura Robotics KK",
+              "segment": "Enterprise",
+              "region": "Asia Pacific",
+              "country": "Japan",
+              "city": "Tokyo"
+            },
+            {
+              "customer_id": "CUS-13",
+              "customer_name": "Nordic Timber Co",
+              "segment": "SMB",
+              "region": "Europe",
+              "country": "Sweden",
+              "city": "Stockholm"
+            },
+            {
+              "customer_id": "CUS-14",
+              "customer_name": "Andes Mining Operations",
+              "segment": "Mid-Market",
+              "region": "Latin America",
+              "country": "Chile",
+              "city": "Santiago"
+            },
+            {
+              "customer_id": "CUS-15",
+              "customer_name": "Redwood Financial Systems",
+              "segment": "Enterprise",
+              "region": "North America",
+              "country": "United States",
+              "city": "New York"
+            }
+          ],
+          "rowCount": 15,
+          "profile": {
+            "rowCount": 15,
+            "columnCount": 6,
+            "duplicateRows": 0,
+            "totalMissingCells": 0,
+            "completenessPercent": 100,
+            "columns": [
+              {
+                "name": "customer_id",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 15,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "CUS-01",
+                    "count": 1
+                  },
+                  {
+                    "value": "CUS-02",
+                    "count": 1
+                  },
+                  {
+                    "value": "CUS-03",
+                    "count": 1
+                  },
+                  {
+                    "value": "CUS-04",
+                    "count": 1
+                  },
+                  {
+                    "value": "CUS-05",
+                    "count": 1
+                  },
+                  {
+                    "value": "CUS-06",
+                    "count": 1
+                  }
+                ],
+                "sampleValues": [
+                  "CUS-01",
+                  "CUS-02",
+                  "CUS-03",
+                  "CUS-04",
+                  "CUS-05"
+                ],
+                "isPrimaryKeyCandidate": true
+              },
+              {
+                "name": "customer_name",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 15,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "Northstar Logistics",
+                    "count": 1
+                  },
+                  {
+                    "value": "Kestrel Manufacturing",
+                    "count": 1
+                  },
+                  {
+                    "value": "Pacific Grid Utilities",
+                    "count": 1
+                  },
+                  {
+                    "value": "Vanguard Retail Group",
+                    "count": 1
+                  },
+                  {
+                    "value": "Helios Energy Corp",
+                    "count": 1
+                  },
+                  {
+                    "value": "Solis Healthcare Network",
+                    "count": 1
+                  }
+                ],
+                "sampleValues": [
+                  "Northstar Logistics",
+                  "Kestrel Manufacturing",
+                  "Pacific Grid Utilities",
+                  "Vanguard Retail Group",
+                  "Helios Energy Corp"
+                ],
+                "isPrimaryKeyCandidate": true
+              },
+              {
+                "name": "segment",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 3,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "Enterprise",
+                    "count": 8
+                  },
+                  {
+                    "value": "Mid-Market",
+                    "count": 5
+                  },
+                  {
+                    "value": "SMB",
+                    "count": 2
+                  }
+                ],
+                "sampleValues": [
+                  "Enterprise",
+                  "Enterprise",
+                  "Enterprise",
+                  "Mid-Market",
+                  "Enterprise"
+                ],
+                "isPrimaryKeyCandidate": false
+              },
+              {
+                "name": "region",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 5,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "North America",
+                    "count": 5
+                  },
+                  {
+                    "value": "Europe",
+                    "count": 4
+                  },
+                  {
+                    "value": "Asia Pacific",
+                    "count": 3
+                  },
+                  {
+                    "value": "Latin America",
+                    "count": 2
+                  },
+                  {
+                    "value": "Middle East",
+                    "count": 1
+                  }
+                ],
+                "sampleValues": [
+                  "North America",
+                  "Europe",
+                  "Asia Pacific",
+                  "North America",
+                  "Europe"
+                ],
+                "isPrimaryKeyCandidate": false
+              },
+              {
+                "name": "country",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 12,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "United States",
+                    "count": 4
+                  },
+                  {
+                    "value": "Germany",
+                    "count": 1
+                  },
+                  {
+                    "value": "Singapore",
+                    "count": 1
+                  },
+                  {
+                    "value": "Canada",
+                    "count": 1
+                  },
+                  {
+                    "value": "United Kingdom",
+                    "count": 1
+                  },
+                  {
+                    "value": "Australia",
+                    "count": 1
+                  }
+                ],
+                "sampleValues": [
+                  "United States",
+                  "Germany",
+                  "Singapore",
+                  "Canada",
+                  "United Kingdom"
+                ],
+                "isPrimaryKeyCandidate": false
+              },
+              {
+                "name": "city",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 15,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "Chicago",
+                    "count": 1
+                  },
+                  {
+                    "value": "Munich",
+                    "count": 1
+                  },
+                  {
+                    "value": "Singapore",
+                    "count": 1
+                  },
+                  {
+                    "value": "Toronto",
+                    "count": 1
+                  },
+                  {
+                    "value": "London",
+                    "count": 1
+                  },
+                  {
+                    "value": "Boston",
+                    "count": 1
+                  }
+                ],
+                "sampleValues": [
+                  "Chicago",
+                  "Munich",
+                  "Singapore",
+                  "Toronto",
+                  "London"
+                ],
+                "isPrimaryKeyCandidate": true
+              }
+            ]
+          },
+          "transforms": [],
+          "undoSnapshots": [],
+          "redoSnapshots": [],
+          "lineage": {
+            "sourceType": "Demonstration Sample Dataset",
+            "fileName": "customers_sample.csv",
+            "importedAt": "2026-12-17T09:46:47.859Z",
+            "importedBy": "Workspace Seed",
+            "refreshHistory": [
+              {
+                "timestamp": "2026-12-17T09:46:47.859Z",
+                "rowsLoaded": 15,
+                "mode": "full",
+                "note": "Initial demonstration dataset provisioned"
+              }
+            ]
+          },
+          "isSample": true,
+          "createdAt": "2026-12-17T09:46:47.859Z",
+          "updatedAt": "2026-12-17T09:46:47.859Z"
+        },
+        {
+          "id": "ds_products",
+          "name": "Products",
+          "tableName": "products",
+          "sourceType": "sample",
+          "fileName": "products_sample.csv",
+          "role": "dimension",
+          "primaryKey": [
+            "product_id"
+          ],
+          "columns": [
+            {
+              "name": "product_id",
+              "type": "string"
+            },
+            {
+              "name": "product_name",
+              "type": "string"
+            },
+            {
+              "name": "category",
+              "type": "string"
+            },
+            {
+              "name": "subcategory",
+              "type": "string"
+            },
+            {
+              "name": "unit_cost",
+              "type": "integer"
+            },
+            {
+              "name": "list_price",
+              "type": "integer"
+            }
+          ],
+          "rows": [
+            {
+              "product_id": "PRD-101",
+              "product_name": "Meridian Core Gateway X1",
+              "category": "Infrastructure",
+              "subcategory": "Gateways",
+              "unit_cost": 420,
+              "list_price": 790
+            },
+            {
+              "product_id": "PRD-102",
+              "product_name": "Meridian Edge Sensor Pro",
+              "category": "Hardware",
+              "subcategory": "Sensors",
+              "unit_cost": 95,
+              "list_price": 199
+            },
+            {
+              "product_id": "PRD-103",
+              "product_name": "Nexus Fiber Switch 48P",
+              "category": "Infrastructure",
+              "subcategory": "Switching",
+              "unit_cost": 680,
+              "list_price": 1290
+            },
+            {
+              "product_id": "PRD-104",
+              "product_name": "Telemetry Cloud Suite (Annual)",
+              "category": "Software",
+              "subcategory": "SaaS",
+              "unit_cost": 110,
+              "list_price": 540
+            },
+            {
+              "product_id": "PRD-105",
+              "product_name": "Atlas Industrial Router",
+              "category": "Infrastructure",
+              "subcategory": "Routing",
+              "unit_cost": 310,
+              "list_price": 620
+            },
+            {
+              "product_id": "PRD-106",
+              "product_name": "PowerSync UPS Rack 3000",
+              "category": "Hardware",
+              "subcategory": "Power",
+              "unit_cost": 280,
+              "list_price": 520
+            },
+            {
+              "product_id": "PRD-107",
+              "product_name": "Sentinel Threat Shield",
+              "category": "Software",
+              "subcategory": "Security",
+              "unit_cost": 85,
+              "list_price": 460
+            },
+            {
+              "product_id": "PRD-108",
+              "product_name": "OpticLink Transceiver Pack",
+              "category": "Hardware",
+              "subcategory": "Optics",
+              "unit_cost": 45,
+              "list_price": 115
+            },
+            {
+              "product_id": "PRD-109",
+              "product_name": "Vertex Data Collector",
+              "category": "Software",
+              "subcategory": "Analytics",
+              "unit_cost": 70,
+              "list_price": 380
+            },
+            {
+              "product_id": "PRD-110",
+              "product_name": "CryoRack Thermal Module",
+              "category": "Hardware",
+              "subcategory": "Cooling",
+              "unit_cost": 190,
+              "list_price": 390
+            },
+            {
+              "product_id": "PRD-111",
+              "product_name": "OmniMesh Access Point",
+              "category": "Infrastructure",
+              "subcategory": "Wireless",
+              "unit_cost": 135,
+              "list_price": 289
+            },
+            {
+              "product_id": "PRD-112",
+              "product_name": "Enterprise SLA Support Plan",
+              "category": "Services",
+              "subcategory": "Support",
+              "unit_cost": 60,
+              "list_price": 350
+            }
+          ],
+          "rowCount": 12,
+          "profile": {
+            "rowCount": 12,
+            "columnCount": 6,
+            "duplicateRows": 0,
+            "totalMissingCells": 0,
+            "completenessPercent": 100,
+            "columns": [
+              {
+                "name": "product_id",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 12,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "PRD-101",
+                    "count": 1
+                  },
+                  {
+                    "value": "PRD-102",
+                    "count": 1
+                  },
+                  {
+                    "value": "PRD-103",
+                    "count": 1
+                  },
+                  {
+                    "value": "PRD-104",
+                    "count": 1
+                  },
+                  {
+                    "value": "PRD-105",
+                    "count": 1
+                  },
+                  {
+                    "value": "PRD-106",
+                    "count": 1
+                  }
+                ],
+                "sampleValues": [
+                  "PRD-101",
+                  "PRD-102",
+                  "PRD-103",
+                  "PRD-104",
+                  "PRD-105"
+                ],
+                "isPrimaryKeyCandidate": true
+              },
+              {
+                "name": "product_name",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 12,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "Meridian Core Gateway X1",
+                    "count": 1
+                  },
+                  {
+                    "value": "Meridian Edge Sensor Pro",
+                    "count": 1
+                  },
+                  {
+                    "value": "Nexus Fiber Switch 48P",
+                    "count": 1
+                  },
+                  {
+                    "value": "Telemetry Cloud Suite (Annual)",
+                    "count": 1
+                  },
+                  {
+                    "value": "Atlas Industrial Router",
+                    "count": 1
+                  },
+                  {
+                    "value": "PowerSync UPS Rack 3000",
+                    "count": 1
+                  }
+                ],
+                "sampleValues": [
+                  "Meridian Core Gateway X1",
+                  "Meridian Edge Sensor Pro",
+                  "Nexus Fiber Switch 48P",
+                  "Telemetry Cloud Suite (Annual)",
+                  "Atlas Industrial Router"
+                ],
+                "isPrimaryKeyCandidate": true
+              },
+              {
+                "name": "category",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 4,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "Infrastructure",
+                    "count": 4
+                  },
+                  {
+                    "value": "Hardware",
+                    "count": 4
+                  },
+                  {
+                    "value": "Software",
+                    "count": 3
+                  },
+                  {
+                    "value": "Services",
+                    "count": 1
+                  }
+                ],
+                "sampleValues": [
+                  "Infrastructure",
+                  "Hardware",
+                  "Infrastructure",
+                  "Software",
+                  "Infrastructure"
+                ],
+                "isPrimaryKeyCandidate": false
+              },
+              {
+                "name": "subcategory",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 12,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "Gateways",
+                    "count": 1
+                  },
+                  {
+                    "value": "Sensors",
+                    "count": 1
+                  },
+                  {
+                    "value": "Switching",
+                    "count": 1
+                  },
+                  {
+                    "value": "SaaS",
+                    "count": 1
+                  },
+                  {
+                    "value": "Routing",
+                    "count": 1
+                  },
+                  {
+                    "value": "Power",
+                    "count": 1
+                  }
+                ],
+                "sampleValues": [
+                  "Gateways",
+                  "Sensors",
+                  "Switching",
+                  "SaaS",
+                  "Routing"
+                ],
+                "isPrimaryKeyCandidate": true
+              },
+              {
+                "name": "unit_cost",
+                "type": "integer",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 12,
+                "min": 45,
+                "max": 680,
+                "mean": 206.6667,
+                "median": 122.5,
+                "stdDev": 181.192,
+                "topValues": [
+                  {
+                    "value": "420",
+                    "count": 1
+                  },
+                  {
+                    "value": "95",
+                    "count": 1
+                  },
+                  {
+                    "value": "680",
+                    "count": 1
+                  },
+                  {
+                    "value": "110",
+                    "count": 1
+                  },
+                  {
+                    "value": "310",
+                    "count": 1
+                  },
+                  {
+                    "value": "280",
+                    "count": 1
+                  }
+                ],
+                "sampleValues": [
+                  420,
+                  95,
+                  680,
+                  110,
+                  310
+                ],
+                "isPrimaryKeyCandidate": true
+              },
+              {
+                "name": "list_price",
+                "type": "integer",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 12,
+                "min": 115,
+                "max": 1290,
+                "mean": 495.25,
+                "median": 425,
+                "stdDev": 296.9675,
+                "topValues": [
+                  {
+                    "value": "790",
+                    "count": 1
+                  },
+                  {
+                    "value": "199",
+                    "count": 1
+                  },
+                  {
+                    "value": "1290",
+                    "count": 1
+                  },
+                  {
+                    "value": "540",
+                    "count": 1
+                  },
+                  {
+                    "value": "620",
+                    "count": 1
+                  },
+                  {
+                    "value": "520",
+                    "count": 1
+                  }
+                ],
+                "sampleValues": [
+                  790,
+                  199,
+                  1290,
+                  540,
+                  620
+                ],
+                "isPrimaryKeyCandidate": true
+              }
+            ]
+          },
+          "transforms": [],
+          "undoSnapshots": [],
+          "redoSnapshots": [],
+          "lineage": {
+            "sourceType": "Demonstration Sample Dataset",
+            "fileName": "products_sample.csv",
+            "importedAt": "2026-12-17T09:46:47.859Z",
+            "importedBy": "Workspace Seed",
+            "refreshHistory": [
+              {
+                "timestamp": "2026-12-17T09:46:47.859Z",
+                "rowsLoaded": 12,
+                "mode": "full",
+                "note": "Initial demonstration dataset provisioned"
+              }
+            ]
+          },
+          "isSample": true,
+          "createdAt": "2026-12-17T09:46:47.859Z",
+          "updatedAt": "2026-12-17T09:46:47.859Z"
+        },
+        {
+          "id": "ds_distributors",
+          "name": "Distributors",
+          "tableName": "distributors",
+          "sourceType": "sample",
+          "fileName": "distributors_sample.csv",
+          "role": "dimension",
+          "primaryKey": [
+            "distributor_id"
+          ],
+          "columns": [
+            {
+              "name": "distributor_id",
+              "type": "string"
+            },
+            {
+              "name": "distributor_name",
+              "type": "string"
+            },
+            {
+              "name": "region",
+              "type": "string"
+            },
+            {
+              "name": "tier",
+              "type": "string"
+            },
+            {
+              "name": "manager",
+              "type": "string"
+            }
+          ],
+          "rows": [
+            {
+              "distributor_id": "DST-01",
+              "distributor_name": "Atlantic Tech Supply",
+              "region": "North America",
+              "tier": "Platinum",
+              "manager": "Elena Vance"
+            },
+            {
+              "distributor_id": "DST-02",
+              "distributor_name": "EuroLink Distribution",
+              "region": "Europe",
+              "tier": "Platinum",
+              "manager": "Lukas Weber"
+            },
+            {
+              "distributor_id": "DST-03",
+              "distributor_name": "APAC Systems Wholesale",
+              "region": "Asia Pacific",
+              "tier": "Gold",
+              "manager": "Kenji Sato"
+            },
+            {
+              "distributor_id": "DST-04",
+              "distributor_name": "LatAm Channel Partners",
+              "region": "Latin America",
+              "tier": "Silver",
+              "manager": "Mateo Silva"
+            },
+            {
+              "distributor_id": "DST-05",
+              "distributor_name": "Gulf Enterprise Channel",
+              "region": "Middle East",
+              "tier": "Gold",
+              "manager": "Tariq Al-Mansoor"
+            },
+            {
+              "distributor_id": "DST-06",
+              "distributor_name": "Midwest Industrial Direct",
+              "region": "North America",
+              "tier": "Silver",
+              "manager": "Sarah Jenkins"
+            }
+          ],
+          "rowCount": 6,
+          "profile": {
+            "rowCount": 6,
+            "columnCount": 5,
+            "duplicateRows": 0,
+            "totalMissingCells": 0,
+            "completenessPercent": 100,
+            "columns": [
+              {
+                "name": "distributor_id",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 6,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "DST-01",
+                    "count": 1
+                  },
+                  {
+                    "value": "DST-02",
+                    "count": 1
+                  },
+                  {
+                    "value": "DST-03",
+                    "count": 1
+                  },
+                  {
+                    "value": "DST-04",
+                    "count": 1
+                  },
+                  {
+                    "value": "DST-05",
+                    "count": 1
+                  },
+                  {
+                    "value": "DST-06",
+                    "count": 1
+                  }
+                ],
+                "sampleValues": [
+                  "DST-01",
+                  "DST-02",
+                  "DST-03",
+                  "DST-04",
+                  "DST-05"
+                ],
+                "isPrimaryKeyCandidate": true
+              },
+              {
+                "name": "distributor_name",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 6,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "Atlantic Tech Supply",
+                    "count": 1
+                  },
+                  {
+                    "value": "EuroLink Distribution",
+                    "count": 1
+                  },
+                  {
+                    "value": "APAC Systems Wholesale",
+                    "count": 1
+                  },
+                  {
+                    "value": "LatAm Channel Partners",
+                    "count": 1
+                  },
+                  {
+                    "value": "Gulf Enterprise Channel",
+                    "count": 1
+                  },
+                  {
+                    "value": "Midwest Industrial Direct",
+                    "count": 1
+                  }
+                ],
+                "sampleValues": [
+                  "Atlantic Tech Supply",
+                  "EuroLink Distribution",
+                  "APAC Systems Wholesale",
+                  "LatAm Channel Partners",
+                  "Gulf Enterprise Channel"
+                ],
+                "isPrimaryKeyCandidate": true
+              },
+              {
+                "name": "region",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 5,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "North America",
+                    "count": 2
+                  },
+                  {
+                    "value": "Europe",
+                    "count": 1
+                  },
+                  {
+                    "value": "Asia Pacific",
+                    "count": 1
+                  },
+                  {
+                    "value": "Latin America",
+                    "count": 1
+                  },
+                  {
+                    "value": "Middle East",
+                    "count": 1
+                  }
+                ],
+                "sampleValues": [
+                  "North America",
+                  "Europe",
+                  "Asia Pacific",
+                  "Latin America",
+                  "Middle East"
+                ],
+                "isPrimaryKeyCandidate": false
+              },
+              {
+                "name": "tier",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 3,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "Platinum",
+                    "count": 2
+                  },
+                  {
+                    "value": "Gold",
+                    "count": 2
+                  },
+                  {
+                    "value": "Silver",
+                    "count": 2
+                  }
+                ],
+                "sampleValues": [
+                  "Platinum",
+                  "Platinum",
+                  "Gold",
+                  "Silver",
+                  "Gold"
+                ],
+                "isPrimaryKeyCandidate": false
+              },
+              {
+                "name": "manager",
+                "type": "string",
+                "nullable": false,
+                "nullCount": 0,
+                "nullPercent": 0,
+                "distinctCount": 6,
+                "min": null,
+                "max": null,
+                "mean": null,
+                "median": null,
+                "stdDev": null,
+                "topValues": [
+                  {
+                    "value": "Elena Vance",
+                    "count": 1
+                  },
+                  {
+                    "value": "Lukas Weber",
+                    "count": 1
+                  },
+                  {
+                    "value": "Kenji Sato",
+                    "count": 1
+                  },
+                  {
+                    "value": "Mateo Silva",
+                    "count": 1
+                  },
+                  {
+                    "value": "Tariq Al-Mansoor",
+                    "count": 1
+                  },
+                  {
+                    "value": "Sarah Jenkins",
+                    "count": 1
+                  }
+                ],
+                "sampleValues": [
+                  "Elena Vance",
+                  "Lukas Weber",
+                  "Kenji Sato",
+                  "Mateo Silva",
+                  "Tariq Al-Mansoor"
+                ],
+                "isPrimaryKeyCandidate": true
+              }
+            ]
+          },
+          "transforms": [],
+          "undoSnapshots": [],
+          "redoSnapshots": [],
+          "lineage": {
+            "sourceType": "Demonstration Sample Dataset",
+            "fileName": "distributors_sample.csv",
+            "importedAt": "2026-12-17T09:46:47.859Z",
+            "importedBy": "Workspace Seed",
+            "refreshHistory": [
+              {
+                "timestamp": "2026-12-17T09:46:47.859Z",
+                "rowsLoaded": 6,
+                "mode": "full",
+                "note": "Initial demonstration dataset provisioned"
+              }
+            ]
+          },
+          "isSample": true,
+          "createdAt": "2026-12-17T09:46:47.859Z",
+          "updatedAt": "2026-12-17T09:46:47.859Z"
+        }
+      ],
+      "relationships": [
+        {
+          "id": "rel_1",
+          "fromTable": "sales_transactions",
+          "fromColumn": "customer_id",
+          "toTable": "customers",
+          "toColumn": "customer_id",
+          "cardinality": "N:1",
+          "crossFilterDirection": "single",
+          "active": true,
+          "confidence": 1,
+          "reason": "Primary key match on customer_id"
+        },
+        {
+          "id": "rel_2",
+          "fromTable": "sales_transactions",
+          "fromColumn": "product_id",
+          "toTable": "products",
+          "toColumn": "product_id",
+          "cardinality": "N:1",
+          "crossFilterDirection": "single",
+          "active": true,
+          "confidence": 1,
+          "reason": "Primary key match on product_id"
+        },
+        {
+          "id": "rel_3",
+          "fromTable": "sales_transactions",
+          "fromColumn": "distributor_id",
+          "toTable": "distributors",
+          "toColumn": "distributor_id",
+          "cardinality": "N:1",
+          "crossFilterDirection": "single",
+          "active": true,
+          "confidence": 1,
+          "reason": "Primary key match on distributor_id"
+        }
+      ],
+      "hierarchies": [
+        {
+          "id": "hier_geo",
+          "name": "Customer Geography",
+          "tableName": "customers",
+          "levels": [
+            "region",
+            "country",
+            "city"
+          ]
+        },
+        {
+          "id": "hier_prod",
+          "name": "Product Taxonomy",
+          "tableName": "products",
+          "levels": [
+            "category",
+            "subcategory",
+            "product_name"
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "id": "msr_rev",
+          "name": "Total Revenue",
+          "tableName": "sales_transactions",
+          "expression": "SUM(sales_transactions[revenue])",
+          "format": "currency",
+          "description": "Sum of net sales revenue across all orders.",
+          "createdAt": "2026-12-17T09:46:47.859Z"
+        },
+        {
+          "id": "msr_profit",
+          "name": "Total Profit",
+          "tableName": "sales_transactions",
+          "expression": "SUM(sales_transactions[profit])",
+          "format": "currency",
+          "description": "Total gross profit (Revenue - COGS).",
+          "createdAt": "2026-12-17T09:46:47.859Z"
+        },
+        {
+          "id": "msr_margin",
+          "name": "Gross Margin %",
+          "tableName": "sales_transactions",
+          "expression": "DIVIDE(SUM(sales_transactions[profit]), SUM(sales_transactions[revenue]), 0)",
+          "format": "percent",
+          "description": "Gross profit divided by total revenue.",
+          "createdAt": "2026-12-17T09:46:47.859Z"
+        },
+        {
+          "id": "msr_aov",
+          "name": "Average Order Value",
+          "tableName": "sales_transactions",
+          "expression": "DIVIDE(SUM(sales_transactions[revenue]), COUNTROWS(sales_transactions), 0)",
+          "format": "currency",
+          "description": "Mean revenue per transaction order.",
+          "createdAt": "2026-12-17T09:46:47.859Z"
+        },
+        {
+          "id": "msr_orders",
+          "name": "Order Count",
+          "tableName": "sales_transactions",
+          "expression": "DISTINCTCOUNT(sales_transactions[order_id])",
+          "format": "integer",
+          "description": "Unique count of order IDs.",
+          "createdAt": "2026-12-17T09:46:47.859Z"
+        },
+        {
+          "id": "msr_budget_var",
+          "name": "Budget Variance %",
+          "tableName": "sales_transactions",
+          "expression": "VAR actual = SUM(sales_transactions[revenue])\nVAR budget = SUM(sales_transactions[budget_revenue])\nRETURN DIVIDE(actual - budget, budget, 0)",
+          "format": "percent",
+          "description": "Percentage variance between actual revenue and budget target.",
+          "createdAt": "2026-12-17T09:46:47.859Z"
+        }
+      ],
+      "calculatedColumns": [],
+      "dashboards": [
+        {
+          "id": "dash_exec",
+          "name": "Executive Performance Overview",
+          "template": "Executive Dashboard",
+          "theme": "meridian",
+          "slicers": [
+            {
+              "id": "slc_region",
+              "label": "Region",
+              "datasetId": "ds_sales",
+              "field": "region",
+              "selectedValues": []
+            },
+            {
+              "id": "slc_status",
+              "label": "Order Status",
+              "datasetId": "ds_sales",
+              "field": "order_status",
+              "selectedValues": []
+            }
+          ],
+          "widgets": [
+            {
+              "id": "w_kpi_rev",
+              "title": "Total Sales Revenue",
+              "subtitle": "Net revenue across all orders",
+              "chartType": "kpi",
+              "datasetId": "ds_sales",
+              "xField": "region",
+              "yFields": [
+                "revenue"
+              ],
+              "aggregation": "sum",
+              "colSpan": 3,
+              "showLabels": true
+            },
+            {
+              "id": "w_kpi_profit",
+              "title": "Gross Profit",
+              "subtitle": "Revenue minus COGS",
+              "chartType": "kpi",
+              "datasetId": "ds_sales",
+              "xField": "region",
+              "yFields": [
+                "profit"
+              ],
+              "aggregation": "sum",
+              "colSpan": 3,
+              "showLabels": true
+            },
+            {
+              "id": "w_kpi_qty",
+              "title": "Units Shipped",
+              "subtitle": "Total unit volume",
+              "chartType": "kpi",
+              "datasetId": "ds_sales",
+              "xField": "region",
+              "yFields": [
+                "quantity"
+              ],
+              "aggregation": "sum",
+              "colSpan": 3,
+              "showLabels": true
+            },
+            {
+              "id": "w_kpi_orders",
+              "title": "Total Orders",
+              "subtitle": "Distinct transactions",
+              "chartType": "kpi",
+              "datasetId": "ds_sales",
+              "xField": "order_id",
+              "yFields": [
+                "order_id"
+              ],
+              "aggregation": "distinct",
+              "colSpan": 3,
+              "showLabels": true
+            },
+            {
+              "id": "w_trend",
+              "title": "Monthly Revenue & Profit Trend",
+              "subtitle": "Actual revenue vs. gross profit over 24 months",
+              "chartType": "combo",
+              "datasetId": "ds_sales",
+              "xField": "order_date",
+              "yFields": [
+                "revenue",
+                "profit"
+              ],
+              "aggregation": "sum",
+              "sortBy": "label_asc",
+              "colSpan": 8,
+              "showLegend": true
+            },
+            {
+              "id": "w_region_donut",
+              "title": "Revenue Share by Region",
+              "subtitle": "Click a slice to cross-filter",
+              "chartType": "donut",
+              "datasetId": "ds_sales",
+              "xField": "region",
+              "yFields": [
+                "revenue"
+              ],
+              "aggregation": "sum",
+              "sortBy": "value_desc",
+              "colSpan": 4,
+              "showLegend": true
+            },
+            {
+              "id": "w_pareto_cust",
+              "title": "Revenue vs. Budget by Region",
+              "subtitle": "Actual revenue compared to budget target",
+              "chartType": "column",
+              "datasetId": "ds_sales",
+              "xField": "region",
+              "yFields": [
+                "revenue",
+                "budget_revenue"
+              ],
+              "aggregation": "sum",
+              "sortBy": "value_desc",
+              "colSpan": 6,
+              "showLegend": true
+            },
+            {
+              "id": "w_dist_table",
+              "title": "Regional Performance Summary",
+              "subtitle": "Aggregated sales metrics by region",
+              "chartType": "table",
+              "datasetId": "ds_sales",
+              "xField": "region",
+              "yFields": [
+                "revenue",
+                "profit",
+                "quantity"
+              ],
+              "aggregation": "sum",
+              "sortBy": "value_desc",
+              "colSpan": 6
+            }
+          ],
+          "bookmarks": [],
+          "createdAt": "2026-12-17T09:46:47.859Z"
+        }
+      ],
+      "databases": [
+        {
+          "id": "db_main",
+          "name": "enterprise_retail",
+          "engine": "sqlite",
+          "fileName": "proj_demo_retail_main.sqlite",
+          "createdAt": "2026-12-17T09:46:47.859Z"
+        }
+      ],
+      "sqlHistory": [
+        {
+          "id": "sql_5e5f9dcd",
+          "databaseId": "db_main",
+          "sql": "SELECT region, ROUND(SUM(revenue),2) AS total_rev FROM sales_transactions GROUP BY region ORDER BY total_rev DESC",
+          "durationMs": 2.08,
+          "rowCount": 5,
+          "executedAt": "2026-12-17T09:46:52.854Z"
+        }
+      ],
+      "aiConversation": [],
+      "createdAt": "2026-12-17T09:46:47.859Z",
+      "updatedAt": "2026-12-17T10:33:28.664Z"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "upl_aaa64a43820c",
+    "projectId": "proj_demo_retail",
+    "fileName": "enterprise_events_220gb.csv",
+    "filePath": "/app/applet/data/uploads/upl_aaa64a43820c_enterprise_events_220gb.csv",
+    "totalBytes": 220000000000,
+    "uploadedBytes": 0,
+    "chunkSize": 8388608,
+    "status": "cancelled",
+    "createdAt": "2026-12-17T10:14:17.187Z",
+    "updatedAt": "2026-12-17T10:14:17.248Z"
+  },
+  {
+    "id": "upl_ddaaf00f3a3e",
+    "projectId": "proj_demo_retail",
+    "fileName": "smoke_stream_test.csv",
+    "filePath": "/app/applet/data/uploads/upl_ddaaf00f3a3e_smoke_stream_test.csv",
+    "totalBytes": 58,
+    "uploadedBytes": 58,
+    "chunkSize": 8388608,
+    "status": "cancelled",
+    "createdAt": "2026-12-17T10:14:17.282Z",
+    "updatedAt": "2026-12-17T10:14:17.644Z"
+  },
+  {
+    "id": "upl_033672da4e6f",
+    "projectId": "proj_demo_retail",
+    "fileName": "verify_stream.csv",
+    "filePath": "/app/applet/data/uploads/upl_033672da4e6f_verify_stream.csv",
+    "totalBytes": 58,
+    "uploadedBytes": 58,
+    "chunkSize": 8388608,
+    "status": "cancelled",
+    "createdAt": "2026-12-17T10:14:40.495Z",
+    "updatedAt": "2026-12-17T10:14:40.645Z"
+  }
+]
